@@ -6,10 +6,10 @@
   "vecka": "2026-W49",
   "giltigt_fran": "2026-11-30",
   "giltigt_till": "2026-12-06",
-  "hamtad": "2026-11-30",
+  "hamtad": "2026-12-01",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
-  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 1 av 68 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
-  "antal": 67,
+  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 1 av 69 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
+  "antal": 68,
   "erbjudanden": [
     {
       "namn": "Julskinka",
@@ -634,6 +634,29 @@
       "form": "torr",
       "varutyp": "barnmat",
       "kategori_kalla": "model"
+    },
+    {
+      "namn": "Levainbröd",
+      "marke": "Dafgårds",
+      "storlek": "600G",
+      "pris_text": "25.00/st",
+      "pris": 25,
+      "pris_typ": "st",
+      "jamforpris": "41.67/kg",
+      "ord_pris": "34.02",
+      "pris_30dgr": "34.02kr/st",
+      "besparing": "9.02kr",
+      "klubbpris": true,
+      "max_kop": null,
+      "markeringar": [
+        "svensk"
+      ],
+      "ursprung": null,
+      "notering": null,
+      "kategori": "matbrod",
+      "form": null,
+      "varutyp": "matbrod",
+      "kategori_kalla": "regel"
     },
     {
       "namn": "Granola, Müsli",
