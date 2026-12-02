@@ -16330,9 +16330,10 @@
     "form": null,
     "varutyp": "matbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-08-28"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-02",
+    "motivering": "Dafgårds Levainbröd 600 g är ett surdegsbröd (matbröd), inte fikabröd/bakverk."
   },
   "levain~bonjour": {
     "kategori": "matbrod",
