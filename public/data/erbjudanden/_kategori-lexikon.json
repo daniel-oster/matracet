@@ -2060,12 +2060,13 @@
   },
   "blandfars~danmark": {
     "kategori": "fars_kottbullar",
-    "form": null,
+    "form": "farsk",
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-03"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-03",
+    "motivering": "Blandfärs 20% fett från köttdisken är rå färs, färsk; kategori stämmer."
   },
   "blandfars~garant": {
     "kategori": "fars_kottbullar",
@@ -3853,9 +3854,10 @@
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-03",
+    "motivering": "Citron klass 1 är färsk frukt; stämmer."
   },
   "classic clean schampo~headshoulders": {
     "kategori": "hygien",
@@ -10847,9 +10849,10 @@
     "form": "farsk",
     "varutyp": "gronsaker",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-03"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-03",
+    "motivering": "Gurka klass 1 är färsk grönsak; kategori och form stämmer."
   },
   "gurka~spanien": {
     "kategori": "gronsaker",
@@ -19760,9 +19763,10 @@
     "form": null,
     "varutyp": "lask_vatten",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-03"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-03",
+    "motivering": "Läsk och julmust är läskedryck; drycker har form null enligt lexikonets konvention."
   },
   "pepsi max lask pet~pepsi": {
     "kategori": "lask_vatten",
@@ -22497,12 +22501,13 @@
   },
   "salsicciafars chorizofars~nonna elide": {
     "kategori": "fars_kottbullar",
-    "form": null,
+    "form": "farsk",
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-03"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-03",
+    "motivering": "Kryddad färs i flera sorter, noterad som färsk; hör till färs/köttbullar, form sätts till färsk."
   },
   "salsicciafars~kottkultur": {
     "kategori": "fars_kottbullar",

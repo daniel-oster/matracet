@@ -769,7 +769,7 @@
       "kategori": "gronsaker",
       "form": "farsk",
       "varutyp": "gronsaker",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-03"
     },
     {
@@ -793,7 +793,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-03"
     },
     {
@@ -834,9 +834,9 @@
       "ursprung": "Italien",
       "notering": "flera sorter, färsk",
       "kategori": "fars_kottbullar",
-      "form": null,
+      "form": "farsk",
       "varutyp": "fars_kottbullar",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-03"
     },
     {

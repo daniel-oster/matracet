@@ -28,9 +28,9 @@
       "ursprung": "Danmark",
       "notering": "20%",
       "kategori": "fars_kottbullar",
-      "form": null,
+      "form": "farsk",
       "varutyp": "fars_kottbullar",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-03"
     },
     {
@@ -3239,7 +3239,7 @@
       "kategori": "lask_vatten",
       "form": null,
       "varutyp": "lask_vatten",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2026-12-25"
     },
     {
