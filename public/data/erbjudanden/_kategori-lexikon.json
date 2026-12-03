@@ -2058,6 +2058,15 @@
     "updated": "2026-11-09",
     "motivering": "Blandfärs ska vara fars_kottbullar – 20%"
   },
+  "blandfars~danmark": {
+    "kategori": "fars_kottbullar",
+    "form": null,
+    "varutyp": "fars_kottbullar",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-03"
+  },
   "blandfars~garant": {
     "kategori": "fars_kottbullar",
     "form": null,
@@ -10832,6 +10841,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "gurka~": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-03"
   },
   "gurka~spanien": {
     "kategori": "gronsaker",
@@ -19737,6 +19755,15 @@
     "updated": "2026-11-09",
     "motivering": "Pepsi max, julmust 20-pack (PEPSI • APOTEKARNES) ska vara lask_vatten – Olika sorter"
   },
+  "pepsi max julmust~pepsi apotekarnes": {
+    "kategori": "lask_vatten",
+    "form": null,
+    "varutyp": "lask_vatten",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-03"
+  },
   "pepsi max lask pet~pepsi": {
     "kategori": "lask_vatten",
     "form": null,
@@ -22467,6 +22494,15 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Salsiccia- och chorizofärs (ICA. Ursprung Sverige): fars kottbullar stämmer"
+  },
+  "salsicciafars chorizofars~nonna elide": {
+    "kategori": "fars_kottbullar",
+    "form": null,
+    "varutyp": "fars_kottbullar",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-03"
   },
   "salsicciafars~kottkultur": {
     "kategori": "fars_kottbullar",
