@@ -6,7 +6,7 @@
   "vecka": "2026-W50",
   "giltigt_fran": "2026-12-07",
   "giltigt_till": "2026-12-13",
-  "hamtad": "2026-12-07",
+  "hamtad": "2026-12-08",
   "kalla_url": "https://www.willys.se/erbjudanden/butik",
   "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 13 av 243 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
   "antal": 230,
@@ -1218,8 +1218,8 @@
       "pris": 11,
       "pris_typ": "multi",
       "jamforpris": "84.62/kg",
-      "ord_pris": null,
-      "pris_30dgr": null,
+      "ord_pris": "12.90",
+      "pris_30dgr": "12.90kr/st",
       "besparing": null,
       "klubbpris": true,
       "max_kop": 3,
@@ -1307,7 +1307,7 @@
       "pris_typ": "st",
       "jamforpris": "99.23/kg",
       "ord_pris": null,
-      "pris_30dgr": null,
+      "pris_30dgr": "12.90kr/st",
       "besparing": null,
       "klubbpris": false,
       "max_kop": 3,
@@ -4370,7 +4370,7 @@
       "max_kop": null,
       "markeringar": [],
       "ursprung": null,
-      "notering": "Olika sorter",
+      "notering": "Olika sorter • Excellence",
       "kategori": "choklad",
       "form": null,
       "varutyp": "choklad",
@@ -4550,7 +4550,7 @@
       "kategori_kalla": "model"
     },
     {
-      "namn": "Klämmisar",
+      "namn": "Fruktklämmisar",
       "marke": "HIPP",
       "storlek": "100G",
       "pris_text": "5 FÖR 50.00",
@@ -4559,7 +4559,7 @@
       "jamforpris": "100.00/kg",
       "ord_pris": "12.50",
       "pris_30dgr": "12.50-13.50kr/st",
-      "besparing": "12.50-17.50kr",
+      "besparing": "12.50-14.50kr",
       "klubbpris": false,
       "max_kop": null,
       "markeringar": [
@@ -4570,7 +4570,7 @@
       "kategori": "barnmat",
       "form": null,
       "varutyp": "barnmat",
-      "kategori_kalla": "model"
+      "kategori_kalla": "regel"
     },
     {
       "namn": "Avfallspåse",

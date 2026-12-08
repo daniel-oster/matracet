@@ -8855,6 +8855,15 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "fruktklammisar~hipp": {
+    "kategori": "barnmat",
+    "form": null,
+    "varutyp": "barnmat",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-08"
+  },
   "fruktklammisar~nestl": {
     "kategori": "bars",
     "form": null,
