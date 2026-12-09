@@ -8857,12 +8857,13 @@
   },
   "fruktklammisar~hipp": {
     "kategori": "barnmat",
-    "form": null,
+    "form": "kyld",
     "varutyp": "barnmat",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-08"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hipps fruktpuré i klämpåse från 6 månader – barnmat, samma som övriga Hipp-klämmisar",
+    "updated": "2026-12-09"
   },
   "fruktklammisar~nestl": {
     "kategori": "bars",
