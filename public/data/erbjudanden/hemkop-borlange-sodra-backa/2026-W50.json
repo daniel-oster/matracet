@@ -6,10 +6,10 @@
   "vecka": "2026-W50",
   "giltigt_fran": "2026-12-07",
   "giltigt_till": "2026-12-13",
-  "hamtad": "2026-12-08",
+  "hamtad": "2026-12-09",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
-  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 2 av 64 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
-  "antal": 62,
+  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 2 av 67 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
+  "antal": 65,
   "erbjudanden": [
     {
       "namn": "Färsk pasta",
@@ -64,7 +64,7 @@
       "pris_typ": "st",
       "jamforpris": "79.90/kg",
       "ord_pris": "65.25",
-      "pris_30dgr": "65.25kr/st",
+      "pris_30dgr": "33.00-65.25kr/st",
       "besparing": "22.46kr",
       "klubbpris": true,
       "max_kop": 5,
@@ -121,6 +121,30 @@
       "kategori": "fagel",
       "form": "fryst",
       "varutyp": "fagel",
+      "kategori_kalla": "model"
+    },
+    {
+      "namn": "Kokt julskinka",
+      "marke": "Dahlbergs",
+      "storlek": "CA 2-3KG",
+      "pris_text": "49.95/kg",
+      "pris": 49.95,
+      "pris_typ": "st",
+      "jamforpris": "49.95/kg",
+      "ord_pris": "69.95",
+      "pris_30dgr": "49.95kr/kg",
+      "besparing": "20.00kr",
+      "klubbpris": true,
+      "max_kop": null,
+      "markeringar": [
+        "svensk",
+        "kott_sverige"
+      ],
+      "ursprung": null,
+      "notering": "med svål",
+      "kategori": "bacon_skinka",
+      "form": "kyld",
+      "varutyp": "bacon_skinka",
       "kategori_kalla": "model"
     },
     {
@@ -328,6 +352,30 @@
       "kategori_kalla": "model"
     },
     {
+      "namn": "Bacon",
+      "marke": "Garant",
+      "storlek": "100-140G",
+      "pris_text": "10.00/st",
+      "pris": 10,
+      "pris_typ": "st",
+      "jamforpris": "71.43-100.00/kg",
+      "ord_pris": "15.61",
+      "pris_30dgr": "15.61-17.50kr/st",
+      "besparing": "5.09-6.98kr",
+      "klubbpris": true,
+      "max_kop": 5,
+      "markeringar": [
+        "svensk",
+        "kott_sverige"
+      ],
+      "ursprung": null,
+      "notering": "flera sorter",
+      "kategori": "bacon_skinka",
+      "form": null,
+      "varutyp": "bacon_skinka",
+      "kategori_kalla": "model"
+    },
+    {
       "namn": "Chicken Nuggets, Chicken Burger",
       "marke": "Kronfågel",
       "storlek": "440G",
@@ -369,6 +417,27 @@
       "kategori": "skaldjur",
       "form": null,
       "varutyp": "skaldjur",
+      "kategori_kalla": "model"
+    },
+    {
+      "namn": "Lindorkulor",
+      "marke": "Lindt",
+      "storlek": "137G",
+      "pris_text": "49.95/st",
+      "pris": 49.95,
+      "pris_typ": "st",
+      "jamforpris": "364.60/kg",
+      "ord_pris": "61.47",
+      "pris_30dgr": "41.95-61.47kr/st",
+      "besparing": "8.68kr",
+      "klubbpris": true,
+      "max_kop": null,
+      "markeringar": [],
+      "ursprung": null,
+      "notering": "flera sorter",
+      "kategori": "choklad",
+      "form": null,
+      "varutyp": "choklad",
       "kategori_kalla": "model"
     },
     {

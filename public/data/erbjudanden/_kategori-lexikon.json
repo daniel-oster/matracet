@@ -13370,6 +13370,15 @@
     "updated": "2026-11-02",
     "motivering": "Julros är en snittblomma/växt"
   },
+  "julservetter 20pack~fixa": {
+    "kategori": "papper_pasar_folie",
+    "form": null,
+    "varutyp": "papper_pasar_folie",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-09"
+  },
   "julservetter~ica": {
     "kategori": "papper_pasar_folie",
     "form": null,
