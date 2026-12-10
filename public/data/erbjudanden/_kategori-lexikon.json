@@ -13375,9 +13375,10 @@
     "form": null,
     "varutyp": "papper_pasar_folie",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-09"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-10",
+    "motivering": "Pappersservetter med julmotiv, förbrukningsvara för bordet – papper_pasar_folie stämmer."
   },
   "julservetter~ica": {
     "kategori": "papper_pasar_folie",
