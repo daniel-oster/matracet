@@ -2397,6 +2397,15 @@
     "updated": "2026-11-09",
     "motivering": "Bondbröd (Östras) ska vara matbrod"
   },
+  "bondmoran~gasene mejeri": {
+    "kategori": "ovrigt",
+    "form": null,
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-10"
+  },
   "bonor kikarter~garant": {
     "kategori": "baljvaxter",
     "form": null,
@@ -4361,6 +4370,15 @@
     "kalla": "model",
     "motivering": "Dadlar är torkad frukt, hör hemma med nötter/torkat",
     "updated": "2026-11-30"
+  },
+  "dadlar~iran": {
+    "kategori": "ovrigt",
+    "form": null,
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-10"
   },
   "dadlar~lyna": {
     "kategori": "notter_torkat",
@@ -9714,6 +9732,15 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Glass (Ben & Jerrys): glass stämmer"
+  },
+  "glass~dazzley": {
+    "kategori": "glass",
+    "form": "fryst",
+    "varutyp": "glass",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-10"
   },
   "glass~gb favorites": {
     "kategori": "glass",
