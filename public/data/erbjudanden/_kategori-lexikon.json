@@ -2398,13 +2398,14 @@
     "motivering": "Bondbröd (Östras) ska vara matbrod"
   },
   "bondmoran~gasene mejeri": {
-    "kategori": "ovrigt",
-    "form": null,
-    "varutyp": "ovrigt",
+    "confidence": "hog",
+    "kalla": "model",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-10"
+    "kategori": "ost_hard",
+    "form": "kyld",
+    "varutyp": "ost_hard",
+    "motivering": "Ost från Gäsene Mejeri, som Hushållsost.",
+    "updated": "2026-12-11"
   },
   "bonor kikarter~garant": {
     "kategori": "baljvaxter",
@@ -4372,13 +4373,14 @@
     "updated": "2026-11-30"
   },
   "dadlar~iran": {
-    "kategori": "ovrigt",
-    "form": null,
-    "varutyp": "ovrigt",
+    "confidence": "hog",
+    "kalla": "model",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-10"
+    "kategori": "notter_torkat",
+    "form": "torr",
+    "varutyp": "notter_torkat",
+    "motivering": "Dadlar är torkad frukt, som övriga dadelposter.",
+    "updated": "2026-12-11"
   },
   "dadlar~lyna": {
     "kategori": "notter_torkat",
@@ -9734,13 +9736,14 @@
     "motivering": "Glass (Ben & Jerrys): glass stämmer"
   },
   "glass~dazzley": {
+    "confidence": "hog",
+    "kalla": "model",
+    "markeringar": [],
     "kategori": "glass",
     "form": "fryst",
     "varutyp": "glass",
-    "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-10"
+    "motivering": "Dazzley är fryst glass.",
+    "updated": "2026-12-11"
   },
   "glass~gb favorites": {
     "kategori": "glass",
