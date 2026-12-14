@@ -15214,6 +15214,15 @@
     "updated": "2026-12-07",
     "motivering": "kokt skinka är chark, kyld vara"
   },
+  "kokt liten julskinka~garant": {
+    "kategori": "bacon_skinka",
+    "form": null,
+    "varutyp": "bacon_skinka",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-14"
+  },
   "kokt skinka rokt skinka~garant": {
     "kategori": "bacon_skinka",
     "form": null,
