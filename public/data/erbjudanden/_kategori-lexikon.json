@@ -15216,12 +15216,13 @@
   },
   "kokt liten julskinka~garant": {
     "kategori": "bacon_skinka",
-    "form": null,
+    "form": "kyld",
     "varutyp": "bacon_skinka",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-14"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kokt, svållös julskinka i kylen: skinka stämmer, form kyld (ej null).",
+    "updated": "2026-12-15"
   },
   "kokt skinka rokt skinka~garant": {
     "kategori": "bacon_skinka",
