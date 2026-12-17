@@ -673,6 +673,15 @@
     "updated": "2026-11-02",
     "motivering": "Apelsiner klassas rätt som frukt"
   },
+  "apelsiner~spanien egypten grekland": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "apelsiner~spanien grekland": {
     "kategori": "frukt",
     "form": "farsk",
@@ -2856,6 +2865,15 @@
     "motivering": "Brysselkål i påse (ICA): grönsak",
     "updated": "2026-10-25"
   },
+  "brysselkal~tyskland nederlanderna": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "brytbonor~tyskland nederlanderna": {
     "kategori": "baljvaxter",
     "form": null,
@@ -4024,6 +4042,15 @@
     "updated": "2026-11-02",
     "motivering": "Citroner 500g (SPANIEN) klassas rätt som frukt"
   },
+  "citroner~spanien egypten": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "citroner~spanien egypten turkiet": {
     "kategori": "frukt",
     "form": "farsk",
@@ -5160,6 +5187,15 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "dill~klass 1": {
+    "kategori": "farska_kryddor",
+    "form": "farsk",
+    "varutyp": "farska_kryddor",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "din egen sill~garant": {
     "kategori": "inlagd_fisk_kaviar",
     "form": null,
@@ -6031,6 +6067,15 @@
     "updated": "2026-11-23",
     "motivering": "Ingefärashot 500 ml är en dryck, ej färsk ingefära"
   },
+  "ekologisk juice~garant eko": {
+    "kategori": "juice_saft",
+    "form": null,
+    "varutyp": "juice_saft",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "ekologisk julskinka~garant eko": {
     "kategori": "bacon_skinka",
     "form": null,
@@ -6790,6 +6835,15 @@
     "kalla": "regel",
     "updated": "2026-08-31"
   },
+  "ekologiska rodbetor~garant sverige": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "ekologiska rodbetor~sverige": {
     "kategori": "potatis_rotfrukt",
     "form": "farsk",
@@ -6924,6 +6978,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "ekologiskt snabbkaffe~garant eko": {
+    "kategori": "kaffe_te",
+    "form": null,
+    "varutyp": "kaffe_te",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "ekologiskt strobrod~garant eko": {
     "kategori": "bak_sott",
@@ -7846,6 +7909,15 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "fast mjolig potatis~garant sverige": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "fast potatis i pase~ica sverige": {
     "kategori": "potatis_rotfrukt",
     "form": "farsk",
@@ -7968,6 +8040,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-09-11"
+  },
+  "fikon~brasilien": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "filmjolk yoghurtkvarg~verum": {
     "kategori": "fil_yoghurt",
@@ -10336,6 +10417,15 @@
     "kalla": "regel",
     "updated": "2026-11-09"
   },
+  "granatapple~egypten turkiet": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "granatapple~turkiet egypten": {
     "kategori": "frukt",
     "form": "farsk",
@@ -11111,6 +11201,15 @@
     "kalla": "model",
     "updated": "2026-11-16",
     "motivering": "Grötris är rissort för risgrynsgröt"
+  },
+  "gruyere~wernerssons": {
+    "kategori": "ovrigt",
+    "form": null,
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "gruyre~engelmanns": {
     "kategori": "ost_hard",
@@ -12345,6 +12444,15 @@
     "kalla": "model",
     "updated": "2026-11-30",
     "motivering": "Högrevsburgare 2-pack: Färs & köttbullar; 2X150G; fetthalt 13% stämmer"
+  },
+  "hogrevsfars~garant": {
+    "kategori": "fars_kottbullar",
+    "form": null,
+    "varutyp": "fars_kottbullar",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "hogrev~prime": {
     "kategori": "kott",
@@ -13901,6 +14009,15 @@
     "updated": "2026-10-26",
     "motivering": "Kaffe (Zoégas): kaffe te stämmer"
   },
+  "kaffe~zogas arvid nordquist": {
+    "kategori": "kaffe_te",
+    "form": null,
+    "varutyp": "kaffe_te",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "kakao~garant": {
     "kategori": "bak_sott",
     "form": "torr",
@@ -14207,6 +14324,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "karrspjall~garant": {
+    "kategori": "kott",
+    "form": null,
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "karr~dalsjofors": {
     "kategori": "kott",
@@ -16462,6 +16588,15 @@
     "motivering": "Laktosfri yoghurt (VALIO): fil/yoghurt",
     "updated": "2026-10-25"
   },
+  "lammfiol~faddman": {
+    "kategori": "kott",
+    "form": null,
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "lammframdel med ben fryst nya zeeland~affco": {
     "kategori": "kott",
     "form": "fryst",
@@ -17149,6 +17284,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-08-28"
+  },
+  "laxsida rokt~falkenberg": {
+    "kategori": "fisk",
+    "form": null,
+    "varutyp": "fisk",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "lax~falkenberg": {
     "kategori": "fisk",
@@ -19413,6 +19557,15 @@
     "updated": "2026-11-02",
     "motivering": "Nötfärs (GARANT) klassas rätt som färs/burgare"
   },
+  "notfars~irland": {
+    "kategori": "fars_kottbullar",
+    "form": null,
+    "varutyp": "fars_kottbullar",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "notfars~smakavgotland": {
     "kategori": "fars_kottbullar",
     "form": null,
@@ -20997,6 +21150,15 @@
     "updated": "2026-11-02",
     "motivering": "Pitabröd 5-pack (Schysst Käk) klassas rätt som frallor_tunnbrod"
   },
+  "pizza 2pack~dr oetker": {
+    "kategori": "pizza",
+    "form": "fryst",
+    "varutyp": "pizza",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "pizza ristorante~dr oetker": {
     "kategori": "pizza",
     "form": "fryst",
@@ -22199,6 +22361,15 @@
     "motivering": "Rakvard.",
     "updated": "2026-08-28"
   },
+  "rakor med skal~garant": {
+    "kategori": "skaldjur",
+    "form": "fryst",
+    "varutyp": "skaldjur",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "rakor med skal~royal greenland": {
     "kategori": "skaldjur",
     "form": "fryst",
@@ -22918,6 +23089,24 @@
     "updated": "2026-11-23",
     "motivering": "Rydbergs rödbetssallad är färdig majonnässallad, ej råvara"
   },
+  "rodkal delad~tyskland sverige": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
+  "rodkal~tyskland sverige": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "rodrakor utan skal~kapten royal": {
     "kategori": "skaldjur",
     "form": null,
@@ -22935,6 +23124,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "rokt lax gravad lax~falkenberg": {
+    "kategori": "fisk",
+    "form": null,
+    "varutyp": "fisk",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "rokt skinka kokt skinka~garant": {
     "kategori": "bacon_skinka",
@@ -24488,6 +24686,15 @@
     "updated": "2026-11-09",
     "motivering": "Skivad fläskkarré (GARANT) ska vara kott – Med ben"
   },
+  "skivad julskinka julkyckling~garant": {
+    "kategori": "bacon_skinka",
+    "form": null,
+    "varutyp": "bacon_skinka",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "skivad julskinka~garant": {
     "kategori": "bacon_skinka",
     "form": "kyld",
@@ -25608,6 +25815,15 @@
     "kalla": "model",
     "motivering": "Snacks (OLW): chips/snacks",
     "updated": "2026-10-25"
+  },
+  "snittamaryllis~blommor": {
+    "kategori": "ovrigt",
+    "form": null,
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "socker salladsartor haricots verts~ica": {
     "kategori": "gronsaker",
@@ -27921,6 +28137,15 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "tomatketchup mayonnaise~heinz": {
+    "kategori": "sas_dressing",
+    "form": "torr",
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "tomatmix~": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -28465,6 +28690,15 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "tunnbrod~polarbrod": {
+    "kategori": "matbrod",
+    "form": null,
+    "varutyp": "matbrod",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "turkisk grekisk yoghurt~arla": {
     "kategori": "fil_yoghurt",
     "form": "kyld",
@@ -28501,6 +28735,15 @@
     "kalla": "model",
     "updated": "2026-11-09",
     "motivering": "Turkisk yoghurt (GARANT) ska vara fil_yoghurt / kyld – Naturell"
+  },
+  "turkisk yoghurt~salakis": {
+    "kategori": "fil_yoghurt",
+    "form": "kyld",
+    "varutyp": "fil_yoghurt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "tutti frutti tyrkisk peber~fazer": {
     "kategori": "godis",
@@ -29342,6 +29585,15 @@
     "updated": "2026-10-26",
     "motivering": "Vildfångad pinklax 4-pack (ROYAL FOODS): fisk stämmer, form justerad till fryst"
   },
+  "vildsvinsfars~ake p": {
+    "kategori": "fars_kottbullar",
+    "form": null,
+    "varutyp": "fars_kottbullar",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
+  },
   "vileda refiller~": {
     "kategori": "stad_disk_tvatt",
     "form": null,
@@ -29580,6 +29832,15 @@
     "kalla": "model",
     "motivering": "Vitost (Apetina): vitost/grillost",
     "updated": "2026-10-25"
+  },
+  "vortbrod utan russin~pagen": {
+    "kategori": "matbrod",
+    "form": null,
+    "varutyp": "matbrod",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-17"
   },
   "vortbrod~ostras": {
     "kategori": "matbrod",
