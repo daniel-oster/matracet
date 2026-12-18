@@ -678,9 +678,10 @@
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk citrusfrukt"
   },
   "apelsiner~spanien grekland": {
     "kategori": "frukt",
@@ -2706,9 +2707,10 @@
     "form": "kyld",
     "varutyp": "ost_fars_mjuk",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Brie är mjukost med vitmögel"
   },
   "brie~prsident": {
     "kategori": "ost_fars_mjuk",
@@ -2870,9 +2872,10 @@
     "form": "farsk",
     "varutyp": "gronsaker",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk kålsort, grönsak"
   },
   "brytbonor~tyskland nederlanderna": {
     "kategori": "baljvaxter",
@@ -4047,9 +4050,10 @@
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk citrusfrukt"
   },
   "citroner~spanien egypten turkiet": {
     "kategori": "frukt",
@@ -5192,9 +5196,10 @@
     "form": "farsk",
     "varutyp": "farska_kryddor",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk krydda, dill"
   },
   "din egen sill~garant": {
     "kategori": "inlagd_fisk_kaviar",
@@ -6072,9 +6077,10 @@
     "form": null,
     "varutyp": "juice_saft",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Juice 250 ml"
   },
   "ekologisk julskinka~garant eko": {
     "kategori": "bacon_skinka",
@@ -6840,9 +6846,10 @@
     "form": "farsk",
     "varutyp": "potatis_rotfrukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Förkokta rödbetor, rotfrukt"
   },
   "ekologiska rodbetor~sverige": {
     "kategori": "potatis_rotfrukt",
@@ -6984,9 +6991,10 @@
     "form": null,
     "varutyp": "kaffe_te",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Snabbkaffe, kaffe"
   },
   "ekologiskt strobrod~garant eko": {
     "kategori": "bak_sott",
@@ -7301,9 +7309,10 @@
     "form": null,
     "varutyp": "knackebrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Knäckebröd"
   },
   "fabodknacke~leksands knacke": {
     "kategori": "knackebrod",
@@ -7914,9 +7923,10 @@
     "form": "farsk",
     "varutyp": "potatis_rotfrukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Matpotatis, rotfrukt"
   },
   "fast potatis i pase~ica sverige": {
     "kategori": "potatis_rotfrukt",
@@ -8046,9 +8056,10 @@
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk frukt"
   },
   "filmjolk yoghurtkvarg~verum": {
     "kategori": "fil_yoghurt",
@@ -9972,9 +9983,10 @@
     "form": "fryst",
     "varutyp": "glass",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Förpackad glass, fryst"
   },
   "glass~lejonet bjornen": {
     "kategori": "glass",
@@ -10001,9 +10013,10 @@
     "form": "fryst",
     "varutyp": "glass",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Glass i 1,5 L, fryst"
   },
   "glass~triumf glass": {
     "kategori": "glass",
@@ -10422,9 +10435,10 @@
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk frukt"
   },
   "granatapple~turkiet egypten": {
     "kategori": "frukt",
@@ -11203,13 +11217,14 @@
     "motivering": "Grötris är rissort för risgrynsgröt"
   },
   "gruyere~wernerssons": {
-    "kategori": "ovrigt",
-    "form": null,
-    "varutyp": "ovrigt",
+    "kategori": "ost_hard",
+    "form": "kyld",
+    "varutyp": "ost_hard",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Gruyère är hårdost; regelverdiktet ovrigt var fel"
   },
   "gruyre~engelmanns": {
     "kategori": "ost_hard",
@@ -12450,9 +12465,10 @@
     "form": null,
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Nötfärs, formbar färs"
   },
   "hogrev~prime": {
     "kategori": "kott",
@@ -14014,9 +14030,10 @@
     "form": null,
     "varutyp": "kaffe_te",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Bryggkaffe/hela bönor, kaffe"
   },
   "kakao~garant": {
     "kategori": "bak_sott",
@@ -14330,9 +14347,10 @@
     "form": null,
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Rått fläskkött (karré), butikens köttdisk"
   },
   "karr~dalsjofors": {
     "kategori": "kott",
@@ -16033,9 +16051,10 @@
     "form": null,
     "varutyp": "fagel",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-08-28"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Rå kycklingfilé"
   },
   "kycklingbrostfil~top choice": {
     "kategori": "fagel",
@@ -16593,9 +16612,10 @@
     "form": null,
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Lammlägg/fiol, rått kött, inte färs"
   },
   "lammframdel med ben fryst nya zeeland~affco": {
     "kategori": "kott",
@@ -17287,12 +17307,13 @@
   },
   "laxsida rokt~falkenberg": {
     "kategori": "fisk",
-    "form": null,
+    "form": "kyld",
     "varutyp": "fisk",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Kallrökt lax, fisk"
   },
   "lax~falkenberg": {
     "kategori": "fisk",
@@ -19562,9 +19583,10 @@
     "form": null,
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Nötfärs 20 %, formbar färs"
   },
   "notfars~smakavgotland": {
     "kategori": "fars_kottbullar",
@@ -21155,9 +21177,10 @@
     "form": "fryst",
     "varutyp": "pizza",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Djupfryst pizza"
   },
   "pizza ristorante~dr oetker": {
     "kategori": "pizza",
@@ -22366,9 +22389,10 @@
     "form": "fryst",
     "varutyp": "skaldjur",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Djupfrysta räkor enligt noteringen"
   },
   "rakor med skal~royal greenland": {
     "kategori": "skaldjur",
@@ -22844,9 +22868,10 @@
     "form": "kyld",
     "varutyp": "ost_hard",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-09-11"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Riven hårdost, kyld"
   },
   "riven ost~garant garant eko": {
     "kategori": "ost_hard",
@@ -23094,18 +23119,20 @@
     "form": "farsk",
     "varutyp": "gronsaker",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk kål, grönsak"
   },
   "rodkal~tyskland sverige": {
     "kategori": "gronsaker",
     "form": "farsk",
     "varutyp": "gronsaker",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färsk kål, grönsak"
   },
   "rodrakor utan skal~kapten royal": {
     "kategori": "skaldjur",
@@ -23127,12 +23154,13 @@
   },
   "rokt lax gravad lax~falkenberg": {
     "kategori": "fisk",
-    "form": null,
+    "form": "kyld",
     "varutyp": "fisk",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Skivad rökt/gravad lax, kyld fisk"
   },
   "rokt skinka kokt skinka~garant": {
     "kategori": "bacon_skinka",
@@ -24499,9 +24527,10 @@
     "form": null,
     "varutyp": "inlagd_fisk_kaviar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Inlagd sill på glas"
   },
   "sill smaglas~garant": {
     "kategori": "inlagd_fisk_kaviar",
@@ -24691,9 +24720,10 @@
     "form": null,
     "varutyp": "bacon_skinka",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Skivad skinka/kycklingpålägg"
   },
   "skivad julskinka~garant": {
     "kategori": "bacon_skinka",
@@ -25817,13 +25847,14 @@
     "updated": "2026-10-25"
   },
   "snittamaryllis~blommor": {
-    "kategori": "ovrigt",
+    "kategori": "blommor_vaxter",
     "form": null,
-    "varutyp": "ovrigt",
+    "varutyp": "blommor_vaxter",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Snittblomma; blommor_vaxter, inte ovrigt"
   },
   "socker salladsartor haricots verts~ica": {
     "kategori": "gronsaker",
@@ -26478,12 +26509,13 @@
   },
   "strimlad kycklingbrostfil~garant": {
     "kategori": "fagel",
-    "form": null,
+    "form": "farsk",
     "varutyp": "fagel",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Strimlad kyckling, färsk förpackning enligt noteringen"
   },
   "strimlad rokt skinka~garant": {
     "kategori": "bacon_skinka",
@@ -28142,9 +28174,10 @@
     "form": "torr",
     "varutyp": "sas_dressing",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Ketchup/majonnäs är såser, hållbara i skafferiet"
   },
   "tomatmix~": {
     "kategori": "gronsaker",
@@ -28695,9 +28728,10 @@
     "form": null,
     "varutyp": "matbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Mjukt tunnbröd, matbröd"
   },
   "turkisk grekisk yoghurt~arla": {
     "kategori": "fil_yoghurt",
@@ -28741,9 +28775,10 @@
     "form": "kyld",
     "varutyp": "fil_yoghurt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Yoghurt 1 kg, kyld"
   },
   "tutti frutti tyrkisk peber~fazer": {
     "kategori": "godis",
@@ -29590,9 +29625,10 @@
     "form": null,
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Färs av vildsvin, formbar färs"
   },
   "vileda refiller~": {
     "kategori": "stad_disk_tvatt",
@@ -29838,9 +29874,10 @@
     "form": null,
     "varutyp": "matbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "updated": "2026-12-18",
+    "motivering": "Vörtbröd, matbröd"
   },
   "vortbrod~ostras": {
     "kategori": "matbrod",

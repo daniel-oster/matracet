@@ -797,9 +797,9 @@
       "ursprung": "Sverige",
       "notering": "färsk",
       "kategori": "fagel",
-      "form": null,
+      "form": "farsk",
       "varutyp": "fagel",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-17"
     },
     {
@@ -864,7 +864,7 @@
       "kategori": "glass",
       "form": "fryst",
       "varutyp": "glass",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-17"
     },
     {
@@ -886,7 +886,7 @@
       "kategori": "ost_hard",
       "form": "kyld",
       "varutyp": "ost_hard",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_fran": "2026-12-17"
     },
     {
