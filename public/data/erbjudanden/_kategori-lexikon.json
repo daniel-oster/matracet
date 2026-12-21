@@ -2867,6 +2867,16 @@
     "motivering": "Brysselkål i påse (ICA): grönsak",
     "updated": "2026-10-25"
   },
+  "brysselkal~": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk brysselkål i påse, grönsak",
+    "updated": "2026-12-21"
+  },
   "brysselkal~tyskland nederlanderna": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -6022,6 +6032,16 @@
     "updated": "2026-11-02",
     "motivering": "Ekologisk gräddfil (Garant Eko) klassas rätt som fil_yoghurt"
   },
+  "ekologisk gronkal~garant eko": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk grönkål i påse",
+    "updated": "2026-12-21"
+  },
   "ekologisk gul rod lok 500~garant eko sverige": {
     "kategori": "lok",
     "form": "farsk",
@@ -7966,6 +7986,16 @@
     "updated": "2026-10-26",
     "motivering": "Toms Ferrari är en godisbit"
   },
+  "ferrero rocher~ferrero": {
+    "kategori": "choklad",
+    "form": null,
+    "varutyp": "choklad",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Ferrero Rocher är chokladpraliner i ask, inte ovrigt",
+    "updated": "2026-12-21"
+  },
   "feta getost~fontana": {
     "kategori": "ost_vit_grill",
     "form": "kyld",
@@ -8565,9 +8595,10 @@
     "form": "torr",
     "varutyp": "kryddor_buljong",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-09-11"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Salt är krydda, torr vara",
+    "updated": "2026-12-21"
   },
   "flintastek~dalsjofors": {
     "kategori": "kott",
@@ -10430,6 +10461,16 @@
     "kalla": "regel",
     "updated": "2026-11-09"
   },
+  "granatapple~": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hel färsk frukt",
+    "updated": "2026-12-21"
+  },
   "granatapple~egypten turkiet": {
     "kategori": "frukt",
     "form": "farsk",
@@ -11353,6 +11394,16 @@
     "kalla": "model",
     "updated": "2026-12-07",
     "motivering": "färsk lök"
+  },
+  "gul rod lok~garant": {
+    "kategori": "lok",
+    "form": "farsk",
+    "varutyp": "lok",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk lök i nät",
+    "updated": "2026-12-21"
   },
   "gulaschsoppa~felix": {
     "kategori": "enportionsratt",
@@ -13591,6 +13642,16 @@
     "motivering": "Bonalpi Juledamer är chokladkonfekt",
     "updated": "2026-11-30"
   },
+  "julefrojd vortbrod~pagen": {
+    "kategori": "matbrod",
+    "form": "kyld",
+    "varutyp": "matbrod",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Pågens vörtbröd/kavring är matbröd",
+    "updated": "2026-12-21"
+  },
   "julefrojd~pagen": {
     "kategori": "fikabrod",
     "form": null,
@@ -13610,6 +13671,16 @@
     "kalla": "model",
     "motivering": "Julgrupp är blommor/växter",
     "updated": "2026-12-14"
+  },
+  "julkorv~garant": {
+    "kategori": "korv",
+    "form": "kyld",
+    "varutyp": "korv",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Rå julkorv, kyld färskkorv",
+    "updated": "2026-12-21"
   },
   "julkryddor~kockens": {
     "kategori": "kryddor_buljong",
@@ -13859,6 +13930,16 @@
     "kalla": "model",
     "motivering": "Kaffe hela bönor (Zoegas): kaffe/te",
     "updated": "2026-10-25"
+  },
+  "kaffebonor~arvid nordquist": {
+    "kategori": "kaffe_te",
+    "form": "torr",
+    "varutyp": "kaffe_te",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hela kaffebönor, inte baljväxt; torr vara",
+    "updated": "2026-12-21"
   },
   "kaffebonor~lavazza": {
     "kategori": "kaffe_te",
@@ -15032,6 +15113,16 @@
     "motivering": "Djupfryst färdig kladdkaka enligt noteringen – bakverk",
     "updated": "2026-11-06"
   },
+  "kladdkaka~fria": {
+    "kategori": "tarta_kaka",
+    "form": "fryst",
+    "varutyp": "tarta_kaka",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Djupfryst kladdkaka (Fria, fryst bakverk)",
+    "updated": "2026-12-21"
+  },
   "kladvardsrulle~ica": {
     "kategori": "stad_disk_tvatt",
     "form": null,
@@ -15129,6 +15220,16 @@
     "kalla": "model",
     "motivering": "Fazer pralinaskar är choklad",
     "updated": "2026-12-14"
+  },
+  "klassiker deluxe~fazer": {
+    "kategori": "choklad",
+    "form": null,
+    "varutyp": "choklad",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fazer Klassiker Deluxe är chokladask (jfr Klassiker chokladask)",
+    "updated": "2026-12-21"
   },
   "klassiker glass~gb glace": {
     "kategori": "glass",
@@ -16926,6 +17027,16 @@
     "updated": "2026-10-26",
     "motivering": "Läsk 4-pack (Mino): lask vatten stämmer"
   },
+  "lask 6pack~cocacola fanta": {
+    "kategori": "lask_vatten",
+    "form": null,
+    "varutyp": "lask_vatten",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Coca-Cola/Fanta i 6-pack är läsk; kategori och form stämmer",
+    "updated": "2026-12-21"
+  },
   "lask 6pack~cocacola fanta sprite": {
     "kategori": "lask_vatten",
     "form": null,
@@ -17543,6 +17654,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-09-11"
+  },
+  "loka 12pack~loka": {
+    "kategori": "lask_vatten",
+    "form": null,
+    "varutyp": "lask_vatten",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Loka är kolsyrat/smaksatt vatten, inte ovrigt",
+    "updated": "2026-12-21"
   },
   "losviktsgodis~smatt gott": {
     "kategori": "godis",
@@ -19019,6 +19140,16 @@
     "kalla": "regel",
     "updated": "2026-08-28"
   },
+  "morotter~garant": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska morötter i påse klass 1",
+    "updated": "2026-12-21"
+  },
   "morotter~garant sverige": {
     "kategori": "potatis_rotfrukt",
     "form": "farsk",
@@ -19956,6 +20087,16 @@
     "updated": "2026-10-26",
     "motivering": "ölkorv är korv"
   },
+  "olkorv~ridderheims": {
+    "kategori": "korv",
+    "form": "kyld",
+    "varutyp": "korv",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Ölkorv är en liten snackkorv, inte pålägg/charkuteri; konsekvent med övriga ölkorv-poster",
+    "updated": "2026-12-21"
+  },
   "olkorv~snack it": {
     "kategori": "korv",
     "form": "kyld",
@@ -20223,6 +20364,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "pajdeg smordeg~garant": {
+    "kategori": "bak_sott",
+    "form": "kyld",
+    "varutyp": "bak_sott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kyld smördeg/pajdeg är bakingrediens, inte smör (regeln föll på \"smör\"); kyld enligt notering",
+    "updated": "2026-12-21"
+  },
   "pajdeg~pop bakery": {
     "kategori": "bak_sott",
     "form": "torr",
@@ -20254,12 +20405,13 @@
   },
   "paj~carolines kok": {
     "kategori": "gratang_paj",
-    "form": null,
+    "form": "kyld",
     "varutyp": "gratang_paj",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kyld färdigpaj enligt notering",
+    "updated": "2026-12-21"
   },
   "palaggschark~charkuterifabriken": {
     "kategori": "palagg_pastej",
@@ -22684,13 +22836,13 @@
   },
   "risgrot~felix": {
     "kategori": "dessert",
-    "form": null,
+    "form": "konserv",
     "varutyp": "dessert",
     "markeringar": [],
     "confidence": "hog",
     "kalla": "model",
-    "motivering": "Felix risgröt är färdig gröt, inte en okänd vara; hör till dessert",
-    "updated": "2026-12-14"
+    "motivering": "Färdig risgröt på burk/kartong är dessert; konserv, inte fryst",
+    "updated": "2026-12-21"
   },
   "risifrutti mannafrutti~risifrutti": {
     "kategori": "dessert",
@@ -23006,6 +23158,16 @@
     "kalla": "model",
     "updated": "2026-11-30",
     "motivering": "Röd- & vitkål: Grönsaker, farsk; I LÖSVIKT; Klass 1 • Delad 14:90 kr/kg • Gäller ej ekologisk • Max 5 kg/hushåll stämmer"
+  },
+  "roda apelsiner~": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk citrusfrukt i nät",
+    "updated": "2026-12-21"
   },
   "roda druvor~": {
     "kategori": "frukt",
@@ -23985,6 +24147,16 @@
     "kalla": "model",
     "updated": "2026-11-09",
     "motivering": "Sås för ugnsbakad fisk (ABBA) ska vara sas_dressing / torr – Olika sorter"
+  },
+  "saser~eriks": {
+    "kategori": "sas_dressing",
+    "form": "konserv",
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Flaskor/burkar med färdig sås, inte torr vara",
+    "updated": "2026-12-21"
   },
   "saser~garant": {
     "kategori": "sas_dressing",
@@ -25461,6 +25633,16 @@
     "updated": "2026-11-02",
     "motivering": "Smörgåsgurka, rödbetor (FELIX) klassas rätt som inlagt_delikatess"
   },
+  "smorgasgurka skivade rodbetor~felix": {
+    "kategori": "inlagt_delikatess",
+    "form": "konserv",
+    "varutyp": "inlagt_delikatess",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Inlagd gurka/rödbetor på burk; konserv snarare än torr",
+    "updated": "2026-12-21"
+  },
   "smorgasgurka~minella": {
     "kategori": "inlagt_delikatess",
     "form": "konserv",
@@ -26429,6 +26611,16 @@
     "kalla": "model",
     "updated": "2026-11-02",
     "motivering": "Städservetter (ELDORADO) klassas rätt som papper/påsar/folie"
+  },
+  "stadspray~ajax": {
+    "kategori": "stad_disk_tvatt",
+    "form": null,
+    "varutyp": "stad_disk_tvatt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Ajax städspray är rengöring",
+    "updated": "2026-12-21"
   },
   "start naturell~start": {
     "kategori": "fil_yoghurt",
@@ -28675,6 +28867,16 @@
     "kalla": "regel",
     "updated": "2026-08-31"
   },
+  "tulpaner 12pack~": {
+    "kategori": "blommor_vaxter",
+    "form": null,
+    "varutyp": "blommor_vaxter",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Snittblommor",
+    "updated": "2026-12-21"
+  },
   "tulpaner 12pack~ica rosa bandet sverige": {
     "kategori": "blommor_vaxter",
     "form": null,
@@ -29504,14 +29706,13 @@
   },
   "vegofars vegobullar~garant": {
     "kategori": "fars_kottbullar",
-    "form": null,
+    "form": "fryst",
     "varutyp": "fars_kottbullar",
-    "markeringar": [
-      "vegansk"
-    ],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Vegofärs/vegobullar mimar färs, enligt vego-regeln hör de till fars_kottbullar; notering säger djupfryst",
+    "updated": "2026-12-21"
   },
   "vegokorv~ica": {
     "kategori": "korv",
@@ -29973,6 +30174,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "wienernougat~fazer": {
+    "kategori": "choklad",
+    "form": null,
+    "varutyp": "choklad",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fazers wienernougat är chokladkonfekt, inte ovrigt",
+    "updated": "2026-12-21"
   },
   "wienerpolser roda polser~gol": {
     "kategori": "korv",
