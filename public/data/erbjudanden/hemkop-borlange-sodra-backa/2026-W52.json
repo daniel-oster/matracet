@@ -8,8 +8,8 @@
   "giltigt_till": "2026-12-27",
   "hamtad": "2026-12-21",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
-  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 70 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
-  "antal": 70,
+  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 71 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
+  "antal": 71,
   "erbjudanden": [
     {
       "namn": "Crème fraîche",
@@ -800,6 +800,30 @@
       "kategori": "gronsaker",
       "form": "farsk",
       "varutyp": "gronsaker",
+      "kategori_kalla": "model",
+      "giltigt_till": "2026-12-24"
+    },
+    {
+      "namn": "Sill",
+      "marke": "Garant",
+      "storlek": "220G, 110/220G",
+      "pris_text": "10.00/st",
+      "pris": 10,
+      "pris_typ": "st",
+      "jamforpris": "45.45-90.91/kg",
+      "ord_pris": "23.70",
+      "pris_30dgr": "10.00kr/st",
+      "besparing": "12.70kr",
+      "klubbpris": true,
+      "max_kop": null,
+      "markeringar": [
+        "msc"
+      ],
+      "ursprung": null,
+      "notering": "flera sorter, i småglas",
+      "kategori": "inlagd_fisk_kaviar",
+      "form": null,
+      "varutyp": "inlagd_fisk_kaviar",
       "kategori_kalla": "model",
       "giltigt_till": "2026-12-24"
     },
