@@ -6,10 +6,10 @@
   "vecka": "2026-W52",
   "giltigt_fran": "2026-12-21",
   "giltigt_till": "2026-12-27",
-  "hamtad": "2026-12-21",
+  "hamtad": "2026-12-22",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
-  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 71 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
-  "antal": 71,
+  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 70 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
+  "antal": 70,
   "erbjudanden": [
     {
       "namn": "Crème fraîche",
@@ -1057,29 +1057,6 @@
       "markeringar": [],
       "ursprung": null,
       "notering": "i ask",
-      "kategori": "choklad",
-      "form": null,
-      "varutyp": "choklad",
-      "kategori_kalla": "model"
-    },
-    {
-      "namn": "Guldask chokladpraliner",
-      "marke": "Anthon Berg",
-      "storlek": "400G",
-      "pris_text": "129.00/st",
-      "pris": 129,
-      "pris_typ": "st",
-      "jamforpris": "322.50/kg",
-      "ord_pris": "149.00",
-      "pris_30dgr": "149.00kr/st",
-      "besparing": "20.00kr",
-      "klubbpris": false,
-      "max_kop": null,
-      "markeringar": [
-        "rainforest"
-      ],
-      "ursprung": null,
-      "notering": null,
       "kategori": "choklad",
       "form": null,
       "varutyp": "choklad",
