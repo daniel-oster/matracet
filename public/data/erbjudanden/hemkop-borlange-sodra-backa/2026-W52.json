@@ -6,10 +6,10 @@
   "vecka": "2026-W52",
   "giltigt_fran": "2026-12-21",
   "giltigt_till": "2026-12-27",
-  "hamtad": "2026-12-22",
+  "hamtad": "2026-12-23",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
-  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 70 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
-  "antal": 70,
+  "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 71 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
+  "antal": 71,
   "erbjudanden": [
     {
       "namn": "Crème fraîche",
@@ -388,6 +388,30 @@
       "kategori": "kex",
       "form": null,
       "varutyp": "kex",
+      "kategori_kalla": "regel"
+    },
+    {
+      "namn": "Pulled Pork",
+      "marke": "Garant",
+      "storlek": "450G",
+      "pris_text": "39.95/st",
+      "pris": 39.95,
+      "pris_typ": "st",
+      "jamforpris": "88.78/kg",
+      "ord_pris": "53.95",
+      "pris_30dgr": "53.95kr/st",
+      "besparing": "14.00kr",
+      "klubbpris": true,
+      "max_kop": null,
+      "markeringar": [
+        "svensk",
+        "kott_sverige"
+      ],
+      "ursprung": "Sverige",
+      "notering": null,
+      "kategori": "kott",
+      "form": null,
+      "varutyp": "kott",
       "kategori_kalla": "regel"
     },
     {
@@ -812,7 +836,7 @@
       "pris_typ": "st",
       "jamforpris": "45.45-90.91/kg",
       "ord_pris": "23.70",
-      "pris_30dgr": "10.00kr/st",
+      "pris_30dgr": "23.70kr/st",
       "besparing": "12.70kr",
       "klubbpris": true,
       "max_kop": null,
