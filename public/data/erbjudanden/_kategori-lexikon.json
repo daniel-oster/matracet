@@ -22288,9 +22288,10 @@
     "form": null,
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-23"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tillagat rivet fläskkött i BBQ-sås, enligt förpackningsbilden.",
+    "updated": "2026-12-24"
   },
   "pulled pork~ica": {
     "kategori": "kott",
