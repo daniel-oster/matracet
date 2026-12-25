@@ -9610,6 +9610,15 @@
     "motivering": "Fryst vego som ersatter kottprodukter — samma regel som Oumph.",
     "updated": "2026-08-28"
   },
+  "fuet tradicional~garant": {
+    "kategori": "charkuterier",
+    "form": null,
+    "varutyp": "charkuterier",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
+  },
   "fuet~garant": {
     "kategori": "charkuterier",
     "form": "kyld",
@@ -12626,6 +12635,15 @@
     "motivering": "Hudvard.",
     "updated": "2026-08-28"
   },
+  "hummer~star of the sea": {
+    "kategori": "skaldjur",
+    "form": "fryst",
+    "varutyp": "skaldjur",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
+  },
   "hummus original~zeinas": {
     "kategori": "inlagt_delikatess",
     "form": "torr",
@@ -15419,6 +15437,15 @@
     "updated": "2026-10-26",
     "motivering": "Kokt helgskinka (NYBERGS DELI): bacon skinka stämmer"
   },
+  "kokt hummer~leroy": {
+    "kategori": "skaldjur",
+    "form": null,
+    "varutyp": "skaldjur",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
+  },
   "kokt julskinka rimmad julskinka~scan": {
     "kategori": "bacon_skinka",
     "form": null,
@@ -17654,6 +17681,15 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-09-11"
+  },
+  "lojrom~ullmo": {
+    "kategori": "ovrigt",
+    "form": "fryst",
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
   },
   "loka 12pack~loka": {
     "kategori": "lask_vatten",
@@ -20315,6 +20351,15 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Ovo vegetariska måltidsdelar (QUORN): tofu tempeh stämmer"
+  },
+  "oxfil~premium butcher": {
+    "kategori": "kott",
+    "form": null,
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
   },
   "oxpytt~findus": {
     "kategori": "enportionsratt",
@@ -27180,6 +27225,15 @@
     "updated": "2026-11-02",
     "motivering": "Notering färsk, kyld kyckling"
   },
+  "svensk kycklinglarfil~lonneberga": {
+    "kategori": "fagel",
+    "form": null,
+    "varutyp": "fagel",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
+  },
   "svensk lammfars~smak av gotland": {
     "kategori": "fars_kottbullar",
     "form": null,
@@ -27249,6 +27303,15 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Svensk oxfilé (Garant): kott stämmer, form justerad till farsk"
+  },
+  "svensk oxfil~scan dalsjofors": {
+    "kategori": "kott",
+    "form": null,
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
   },
   "svensk romansallad~": {
     "kategori": "gronsaker",
@@ -28006,6 +28069,15 @@
     "kalla": "model",
     "motivering": "Lipton tepåsar, te",
     "updated": "2026-11-30"
+  },
+  "tex mex chips~santa maria": {
+    "kategori": "chips_snacks",
+    "form": null,
+    "varutyp": "chips_snacks",
+    "markeringar": [],
+    "confidence": "lag",
+    "kalla": "regel",
+    "updated": "2026-12-25"
   },
   "tex mex matchips~ica": {
     "kategori": "chips_snacks",
