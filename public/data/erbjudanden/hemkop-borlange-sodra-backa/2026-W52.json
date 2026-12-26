@@ -729,9 +729,9 @@
       "ursprung": "Sverige",
       "notering": null,
       "kategori": "kott",
-      "form": null,
+      "form": "farsk",
       "varutyp": "kott",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -797,7 +797,7 @@
       "kategori": "skaldjur",
       "form": null,
       "varutyp": "skaldjur",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -817,9 +817,9 @@
       "ursprung": null,
       "notering": null,
       "kategori": "charkuterier",
-      "form": null,
+      "form": "kyld",
       "varutyp": "charkuterier",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -865,7 +865,7 @@
       "kategori": "skaldjur",
       "form": "fryst",
       "varutyp": "skaldjur",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -1584,9 +1584,9 @@
       "ursprung": null,
       "notering": "OXFILÉ 379/KG",
       "kategori": "kott",
-      "form": null,
+      "form": "farsk",
       "varutyp": "kott",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -1610,9 +1610,9 @@
       "ursprung": "Sverige",
       "notering": "färsk",
       "kategori": "fagel",
-      "form": null,
+      "form": "farsk",
       "varutyp": "fagel",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -1632,9 +1632,9 @@
       "ursprung": null,
       "notering": "flera sorter",
       "kategori": "chips_snacks",
-      "form": null,
+      "form": "torr",
       "varutyp": "chips_snacks",
-      "kategori_kalla": "regel",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     },
     {
@@ -1677,10 +1677,10 @@
       "markeringar": [],
       "ursprung": null,
       "notering": "djupfryst",
-      "kategori": "ovrigt",
+      "kategori": "inlagd_fisk_kaviar",
       "form": "fryst",
-      "varutyp": "ovrigt",
-      "kategori_kalla": "regel",
+      "varutyp": "inlagd_fisk_kaviar",
+      "kategori_kalla": "model",
       "giltigt_till": "2027-12-31"
     }
   ]

@@ -9612,12 +9612,13 @@
   },
   "fuet tradicional~garant": {
     "kategori": "charkuterier",
-    "form": null,
+    "form": "kyld",
     "varutyp": "charkuterier",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Spansk lufttorkad salami, charkvara",
+    "updated": "2026-12-26"
   },
   "fuet~garant": {
     "kategori": "charkuterier",
@@ -12640,9 +12641,10 @@
     "form": "fryst",
     "varutyp": "skaldjur",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Djupfryst hummer",
+    "updated": "2026-12-26"
   },
   "hummus original~zeinas": {
     "kategori": "inlagt_delikatess",
@@ -15442,9 +15444,10 @@
     "form": null,
     "varutyp": "skaldjur",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kokt amerikansk hummer, skaldjur; förvaringsform okänd",
+    "updated": "2026-12-26"
   },
   "kokt julskinka rimmad julskinka~scan": {
     "kategori": "bacon_skinka",
@@ -17683,13 +17686,14 @@
     "updated": "2026-09-11"
   },
   "lojrom~ullmo": {
-    "kategori": "ovrigt",
+    "kategori": "inlagd_fisk_kaviar",
     "form": "fryst",
-    "varutyp": "ovrigt",
+    "varutyp": "inlagd_fisk_kaviar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Siklöjerom, hör till kaviar och rom",
+    "updated": "2026-12-26"
   },
   "loka 12pack~loka": {
     "kategori": "lask_vatten",
@@ -20354,12 +20358,13 @@
   },
   "oxfil~premium butcher": {
     "kategori": "kott",
-    "form": null,
+    "form": "farsk",
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hel oxfilé sald per kilo",
+    "updated": "2026-12-26"
   },
   "oxpytt~findus": {
     "kategori": "enportionsratt",
@@ -27227,12 +27232,13 @@
   },
   "svensk kycklinglarfil~lonneberga": {
     "kategori": "fagel",
-    "form": null,
+    "form": "farsk",
     "varutyp": "fagel",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk benfri filé av kycklinglår",
+    "updated": "2026-12-26"
   },
   "svensk lammfars~smak av gotland": {
     "kategori": "fars_kottbullar",
@@ -27306,12 +27312,13 @@
   },
   "svensk oxfil~scan dalsjofors": {
     "kategori": "kott",
-    "form": null,
+    "form": "farsk",
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hel nötfilé i styckvikt, färskt kött",
+    "updated": "2026-12-26"
   },
   "svensk romansallad~": {
     "kategori": "gronsaker",
@@ -28072,12 +28079,13 @@
   },
   "tex mex chips~santa maria": {
     "kategori": "chips_snacks",
-    "form": null,
+    "form": "torr",
     "varutyp": "chips_snacks",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-25"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Majschips i påse, tilltugg",
+    "updated": "2026-12-26"
   },
   "tex mex matchips~ica": {
     "kategori": "chips_snacks",
