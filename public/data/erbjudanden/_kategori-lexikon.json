@@ -290,9 +290,10 @@
     "form": null,
     "varutyp": "ol_cider",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Cider utan alkohol",
+    "updated": "2026-12-28"
   },
   "alkoholfri ol 24pack~carlsberg": {
     "kategori": "ol_cider",
@@ -481,6 +482,16 @@
     "kalla": "model",
     "motivering": "Ananas 3-pack (DOLE): frukt",
     "updated": "2026-10-25"
+  },
+  "ananas~costa rica": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk ananas",
+    "updated": "2026-12-28"
   },
   "angen flader energidryck burk~latitude 65": {
     "kategori": "energidryck",
@@ -884,6 +895,16 @@
     "updated": "2026-11-02",
     "motivering": "Ärter med fläsk, bruna bönor (FELIX) klassas rätt som baljvaxter"
   },
+  "artor~apetit": {
+    "kategori": "gronsaker",
+    "form": "fryst",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta gröna ärtor",
+    "updated": "2026-12-28"
+  },
   "artsoppa bruna bonor~siljans chark": {
     "kategori": "enportionsratt",
     "form": null,
@@ -1238,6 +1259,16 @@
     "motivering": "Babyplommontomater är grönsak",
     "updated": "2026-12-14"
   },
+  "babyplommontomater~spanien marocko": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska småtomater, plommon bara formen",
+    "updated": "2026-12-28"
+  },
   "babyschampo oparfymerad~minstingen": {
     "kategori": "bloja_babyvard",
     "form": null,
@@ -1262,9 +1293,10 @@
     "form": "farsk",
     "varutyp": "gronsaker",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska salladsblad i påse",
+    "updated": "2026-12-28"
   },
   "babytval baby schampo~natusan johnson": {
     "kategori": "bloja_babyvard",
@@ -1708,6 +1740,16 @@
     "motivering": "Bearnaisesås/aioli är sås",
     "updated": "2026-12-14"
   },
+  "bearnaisesas aioli~lohmanders": {
+    "kategori": "sas_dressing",
+    "form": "kyld",
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kylda såser från Lohmanders",
+    "updated": "2026-12-28"
+  },
   "bearnaisesas klassisk~garant": {
     "kategori": "sas_dressing",
     "form": "torr",
@@ -1839,6 +1881,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-08-31"
+  },
+  "big fries~aviko": {
+    "kategori": "potatisprodukter",
+    "form": "fryst",
+    "varutyp": "potatisprodukter",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta pommes från Aviko",
+    "updated": "2026-12-28"
   },
   "bigarraer~turkiet grekland": {
     "kategori": "bar",
@@ -2828,6 +2880,16 @@
     "updated": "2026-10-26",
     "motivering": "Brudorkidé: blommor vaxter stämmer"
   },
+  "brudorkid~blommor": {
+    "kategori": "blommor_vaxter",
+    "form": null,
+    "varutyp": "blommor_vaxter",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Orkidé i kruka, inte mat",
+    "updated": "2026-12-28"
+  },
   "brudorkid~nederlanderna": {
     "kategori": "blommor_vaxter",
     "form": null,
@@ -2886,6 +2948,16 @@
     "kalla": "model",
     "updated": "2026-12-18",
     "motivering": "Färsk kålsort, grönsak"
+  },
+  "brytbonor~marocko": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska gröna bönor, inte torkad baljväxt",
+    "updated": "2026-12-28"
   },
   "brytbonor~tyskland nederlanderna": {
     "kategori": "baljvaxter",
@@ -3064,6 +3136,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "butternut pumpa~spanien": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hel färsk butternutpumpa",
+    "updated": "2026-12-28"
+  },
   "butternutpumpa delad~spanien": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -3214,6 +3296,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "cashewnotter~den lille nttefabrikken": {
+    "kategori": "notter_torkat",
+    "form": null,
+    "varutyp": "notter_torkat",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Naturella nötter",
+    "updated": "2026-12-28"
   },
   "cashewnotter~ica gott liv": {
     "kategori": "notter_torkat",
@@ -3530,12 +3622,13 @@
   },
   "chips ostsnacks jordnotsringar~estrella": {
     "kategori": "chips_snacks",
-    "form": null,
+    "form": "torr",
     "varutyp": "chips_snacks",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Estrellas chips och snacks",
+    "updated": "2026-12-28"
   },
   "chips ostsnacks~estrella": {
     "kategori": "chips_snacks",
@@ -4204,6 +4297,16 @@
     "kalla": "regel",
     "updated": "2026-08-28"
   },
+  "cocktailtomater~": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska småtomater på kvist",
+    "updated": "2026-12-28"
+  },
   "cocktailtomater~klass 1": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -4674,6 +4777,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "delad butternut pumpa~spanien": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Delad färsk pumpa i lösvikt",
+    "updated": "2026-12-28"
+  },
   "delad butternut pumpa~spanien portugal": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -4719,6 +4832,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "delad honungsmelon~brasilien": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Delad melon, färsk frukt",
+    "updated": "2026-12-28"
+  },
   "delad kalrot rotselleri~sverige": {
     "kategori": "potatis_rotfrukt",
     "form": "farsk",
@@ -4737,6 +4860,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "delad spetskal~nederlanderna": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Delad färsk spetskål",
+    "updated": "2026-12-28"
   },
   "delad spetskal~sverige": {
     "kategori": "gronsaker",
@@ -4824,6 +4957,16 @@
     "kalla": "model",
     "updated": "2026-12-07",
     "motivering": "köttbullar"
+  },
+  "delikatesspotatis~": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk matpotatis i påse",
+    "updated": "2026-12-28"
   },
   "deluxe~oatly": {
     "kategori": "vaxtdryck",
@@ -5219,6 +5362,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "dippmix~estrella": {
+    "kategori": "kryddor_buljong",
+    "form": "torr",
+    "varutyp": "kryddor_buljong",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kryddblandning till dipp",
+    "updated": "2026-12-28"
   },
   "dippmix~olw": {
     "kategori": "kryddor_buljong",
@@ -5822,6 +5975,16 @@
     "updated": "2026-10-30",
     "motivering": "Basilika på 10 st-pris är färsk krydda, inte torkad – farska_kryddor stämmer."
   },
+  "ekologisk biff i bit~garant eko": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Ekologiskt nötkött i bit",
+    "updated": "2026-12-28"
+  },
   "ekologisk biff med kappa~garant eko": {
     "kategori": "kott",
     "form": null,
@@ -5923,6 +6086,16 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Ekologisk citron (Garant Eko): frukt stämmer"
+  },
+  "ekologisk citrusjuice~garant eko": {
+    "kategori": "juice_saft",
+    "form": null,
+    "varutyp": "juice_saft",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Juice av citrusfrukt",
+    "updated": "2026-12-28"
   },
   "ekologisk crme fraiche~garant eko": {
     "kategori": "fil_yoghurt",
@@ -6465,12 +6638,13 @@
   },
   "ekologiska bar~garant eko": {
     "kategori": "bar",
-    "form": "farsk",
+    "form": "fryst",
     "varutyp": "bar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Djupfrysta bär enligt notering",
+    "updated": "2026-12-28"
   },
   "ekologiska betor~garant eko sverige": {
     "kategori": "potatis_rotfrukt",
@@ -6648,6 +6822,16 @@
     "kalla": "model",
     "motivering": "Ekologiska havregryn (Garant Eko): flingor/müsli/gryn",
     "updated": "2026-10-25"
+  },
+  "ekologiska jordartskockor polka gulbetor~garant eko sverige": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Rotfrukter: jordärtskocka och betor",
+    "updated": "2026-12-28"
   },
   "ekologiska jordartskockor~garant eko sverige": {
     "kategori": "gronsaker",
@@ -7653,6 +7837,16 @@
     "updated": "2026-10-26",
     "motivering": "Färsk laxsida ASC (ICA Gott liv. Ursprung Norge): fisk stämmer"
   },
+  "farsk oxfil~natures meadow": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk hel oxfilé",
+    "updated": "2026-12-28"
+  },
   "farsk panerad schnitzel~ica ursprung sverige": {
     "kategori": "enportionsratt",
     "form": null,
@@ -7795,6 +7989,16 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "namnet säger färska kryddor"
+  },
+  "farska kryddor 15~spanien italien marocko": {
+    "kategori": "farska_kryddor",
+    "form": "farsk",
+    "varutyp": "farska_kryddor",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska örter i kruka eller påse",
+    "updated": "2026-12-28"
   },
   "farska kryddor i kruka~ica i love eco": {
     "kategori": "kryddor_buljong",
@@ -9235,6 +9439,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "fryst oxfil~naturkott": {
+    "kategori": "kott",
+    "form": "fryst",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fryst hel oxfilé",
+    "updated": "2026-12-28"
+  },
   "fryst oxpytt~findus": {
     "kategori": "enportionsratt",
     "form": "fryst",
@@ -9962,6 +10176,16 @@
     "kalla": "model",
     "updated": "2026-11-30",
     "motivering": "Glasspint: Glass, fryst; 460ML; Olika sorter stämmer"
+  },
+  "glasspint~sammontana barattolino": {
+    "kategori": "glass",
+    "form": "fryst",
+    "varutyp": "glass",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Glass i burk från Sammontana",
+    "updated": "2026-12-28"
   },
   "glass~alvestaglass": {
     "kategori": "glass",
@@ -11171,6 +11395,16 @@
     "motivering": "Gröna oliver (FIGARO): inlagt/delikatess",
     "updated": "2026-10-25"
   },
+  "grona roda druvor~": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färska vindruvor",
+    "updated": "2026-12-28"
+  },
   "grona vaxter 17cm~": {
     "kategori": "blommor_vaxter",
     "form": null,
@@ -11515,12 +11749,13 @@
   },
   "gyros~garant": {
     "kategori": "kott",
-    "form": null,
+    "form": "kyld",
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färdigkryddat griskött att värma",
+    "updated": "2026-12-28"
   },
   "hallon i ask~ica": {
     "kategori": "bar",
@@ -11826,6 +12061,16 @@
     "updated": "2026-11-09",
     "motivering": "Handdiskmedel (YES) ska vara stad_disk_tvatt – Olika sorter"
   },
+  "handskalade rakor~engelsviken": {
+    "kategori": "skaldjur",
+    "form": "kyld",
+    "varutyp": "skaldjur",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Skalade räkor i lag",
+    "updated": "2026-12-28"
+  },
   "handskalade rakor~falkenberg": {
     "kategori": "skaldjur",
     "form": null,
@@ -12077,6 +12322,18 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Havredryck (ELDORADO): vaxtdryck stämmer"
+  },
+  "havredryck~garant": {
+    "kategori": "vaxtdryck",
+    "form": null,
+    "varutyp": "vaxtdryck",
+    "markeringar": [
+      "vegansk"
+    ],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Havrebaserad växtdryck",
+    "updated": "2026-12-28"
   },
   "havreflingor~frebaco kvarn": {
     "kategori": "flingor_musli",
@@ -12445,6 +12702,16 @@
     "motivering": "Helgbukett: blommor/växter",
     "updated": "2026-10-25"
   },
+  "helgbukett~blommor": {
+    "kategori": "blommor_vaxter",
+    "form": null,
+    "varutyp": "blommor_vaxter",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Snittblommor",
+    "updated": "2026-12-28"
+  },
   "helgprinskorv~scan": {
     "kategori": "korv",
     "form": null,
@@ -12568,6 +12835,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "honungsmelon~brasilien": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Hel färsk melon",
+    "updated": "2026-12-28"
   },
   "hoststjarna~ica rosa bandet sverige": {
     "kategori": "blommor_vaxter",
@@ -13156,6 +13433,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "isbitar~omega": {
+    "kategori": "ovrigt",
+    "form": "fryst",
+    "varutyp": "ovrigt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fryst vatten till drycker, ingen bättre kategori",
+    "updated": "2026-12-28"
+  },
   "isglass 7pack~nestl": {
     "kategori": "glass",
     "form": "fryst",
@@ -13566,12 +13853,13 @@
   },
   "juice smoothie~bramhults": {
     "kategori": "juice_saft",
-    "form": null,
+    "form": "kyld",
     "varutyp": "juice_saft",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kylda juicer och smoothies",
+    "updated": "2026-12-28"
   },
   "juice~bramhults": {
     "kategori": "juice_saft",
@@ -14298,6 +14586,16 @@
     "kalla": "model",
     "updated": "2026-11-02",
     "motivering": "Kaltbach är en schweizisk grottlagrad ost"
+  },
+  "kalventrecote~prime": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Entrecôte av kalv",
+    "updated": "2026-12-28"
   },
   "kalvhogrev i bit~prime": {
     "kategori": "kott",
@@ -16064,6 +16362,16 @@
     "kalla": "model",
     "updated": "2026-07-31"
   },
+  "kvarg~garant": {
+    "kategori": "fil_yoghurt",
+    "form": "kyld",
+    "varutyp": "fil_yoghurt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kvarg hör till fil och yoghurt",
+    "updated": "2026-12-28"
+  },
   "kvarg~lindahls": {
     "kategori": "fil_yoghurt",
     "form": "kyld",
@@ -17528,9 +17836,10 @@
     "form": null,
     "varutyp": "matbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Surdegsbröd",
+    "updated": "2026-12-28"
   },
   "levain~fazer": {
     "kategori": "matbrod",
@@ -17551,6 +17860,16 @@
     "kalla": "model",
     "motivering": "Levain (PÅGEN): matbröd",
     "updated": "2026-10-25"
+  },
+  "levain~sodervidinge": {
+    "kategori": "matbrod",
+    "form": null,
+    "varutyp": "matbrod",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Surdegsbröd",
+    "updated": "2026-12-28"
   },
   "levain~sodervidinge bagersro": {
     "kategori": "matbrod",
@@ -18132,6 +18451,16 @@
     "kalla": "model",
     "motivering": "Mandelmassa är bakingrediens",
     "updated": "2026-11-30"
+  },
+  "mandelpotatis~garant sverige": {
+    "kategori": "potatis_rotfrukt",
+    "form": "farsk",
+    "varutyp": "potatis_rotfrukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Potatissort, mandel är bara namnet",
+    "updated": "2026-12-28"
   },
   "mango~": {
     "kategori": "frukt",
@@ -19394,6 +19723,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "mums pannkakor~pop bakery": {
+    "kategori": "enportionsratt",
+    "form": null,
+    "varutyp": "enportionsratt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färdiga pannkakor att värma",
+    "updated": "2026-12-28"
+  },
   "mumspannkakor~pop bakery": {
     "kategori": "enportionsratt",
     "form": null,
@@ -19704,12 +20043,13 @@
   },
   "not gront fars~garant": {
     "kategori": "fars_kottbullar",
-    "form": null,
+    "form": "farsk",
     "varutyp": "fars_kottbullar",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-09-11"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Köttfärs blandad med grönsaker",
+    "updated": "2026-12-28"
   },
   "not pat delikatesspat hundmat~doggy delikat": {
     "kategori": "djurmat",
@@ -20424,6 +20764,16 @@
     "motivering": "Kyld smördeg/pajdeg är bakingrediens, inte smör (regeln föll på \"smör\"); kyld enligt notering",
     "updated": "2026-12-21"
   },
+  "pajdeg smordeg~pop bakery": {
+    "kategori": "bak_sott",
+    "form": "kyld",
+    "varutyp": "bak_sott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kyld deg till bakning, inget matfett",
+    "updated": "2026-12-28"
+  },
   "pajdeg~pop bakery": {
     "kategori": "bak_sott",
     "form": "torr",
@@ -20502,12 +20852,13 @@
   },
   "pan pizza 9pack~billys": {
     "kategori": "pizza",
-    "form": null,
+    "form": "fryst",
     "varutyp": "pizza",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-08-31"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta panpizzor från Billys",
+    "updated": "2026-12-28"
   },
   "pan pizza~billys": {
     "kategori": "pizza",
@@ -20898,14 +21249,25 @@
     "kalla": "regel",
     "updated": "2026-08-28"
   },
+  "passionsfrukt~": {
+    "kategori": "frukt",
+    "form": "farsk",
+    "varutyp": "frukt",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk passionsfrukt",
+    "updated": "2026-12-28"
+  },
   "passionsfrukt~colombia": {
     "kategori": "frukt",
     "form": "farsk",
     "varutyp": "frukt",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-08-28"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk passionsfrukt",
+    "updated": "2026-12-28"
   },
   "pasta classic~barilla": {
     "kategori": "pasta",
@@ -21412,6 +21774,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "pizzabotten 2pack~amante pizza": {
+    "kategori": "bak_sott",
+    "form": "fryst",
+    "varutyp": "bak_sott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fryst pizzabotten, bakas vidare hemma",
+    "updated": "2026-12-28"
+  },
   "pizzabotten~garant": {
     "kategori": "bak_sott",
     "form": "torr",
@@ -21540,9 +21912,20 @@
     "form": "torr",
     "varutyp": "sas_dressing",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tomatsås för pizza",
+    "updated": "2026-12-28"
+  },
+  "pizzasas~mutti": {
+    "kategori": "sas_dressing",
+    "form": "torr",
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tomatsås för pizza",
+    "updated": "2026-12-28"
   },
   "pizza~dr oetker": {
     "kategori": "pizza",
@@ -22032,12 +22415,13 @@
   },
   "prosciutto crudo~zeta": {
     "kategori": "charkuterier",
-    "form": null,
+    "form": "kyld",
     "varutyp": "charkuterier",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Lufttorkad skinka, italiensk chark",
+    "updated": "2026-12-28"
   },
   "prosciutto~garant": {
     "kategori": "charkuterier",
@@ -22646,12 +23030,13 @@
   },
   "raksallad skagenrora~rydbergs": {
     "kategori": "skaldjur",
-    "form": null,
+    "form": "kyld",
     "varutyp": "skaldjur",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-31"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Räkröra som pålägg, räkor huvudingrediens",
+    "updated": "2026-12-28"
   },
   "rakvard~gillette venus": {
     "kategori": "hygien",
@@ -22806,6 +23191,16 @@
     "kalla": "model",
     "motivering": "Rengöring (GRUMME): städ/disk/tvätt",
     "updated": "2026-10-25"
+  },
+  "renytterfil~ake p": {
+    "kategori": "kott",
+    "form": null,
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Ytterfilé av ren, rått kött",
+    "updated": "2026-12-28"
   },
   "revben~dalsjofors": {
     "kategori": "kott",
@@ -23105,13 +23500,14 @@
     "updated": "2026-07-17"
   },
   "roastn toast~pagen": {
-    "kategori": "frallor_tunnbrod",
+    "kategori": "matbrod",
     "form": null,
-    "varutyp": "frallor_tunnbrod",
+    "varutyp": "matbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Pågens rostbröd i skivor",
+    "updated": "2026-12-28"
   },
   "rod grapefrukt~": {
     "kategori": "frukt",
@@ -23374,6 +23770,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "rokt kokt skinka~garant": {
+    "kategori": "bacon_skinka",
+    "form": "kyld",
+    "varutyp": "bacon_skinka",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Skivad skinka som pålägg",
+    "updated": "2026-12-28"
+  },
   "rokt lax gravad lax~falkenberg": {
     "kategori": "fisk",
     "form": "kyld",
@@ -23383,6 +23789,16 @@
     "kalla": "model",
     "updated": "2026-12-18",
     "motivering": "Skivad rökt/gravad lax, kyld fisk"
+  },
+  "rokt ost~wernerssons": {
+    "kategori": "ost_hard",
+    "form": "kyld",
+    "varutyp": "ost_hard",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Rökt holländsk hårdost enligt förpackningen",
+    "updated": "2026-12-28"
   },
   "rokt skinka kokt skinka~garant": {
     "kategori": "bacon_skinka",
@@ -23603,13 +24019,14 @@
     "motivering": "kokt rostbiff säljs som pålägg, kyld"
   },
   "rostbiff~prime patrol": {
-    "kategori": "kott",
-    "form": null,
-    "varutyp": "kott",
+    "kategori": "charkuterier",
+    "form": "kyld",
+    "varutyp": "charkuterier",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-31"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Skivad rostbiff som pålägg enligt bild",
+    "updated": "2026-12-28"
   },
   "rostbrod~skogaholm": {
     "kategori": "matbrod",
@@ -24043,6 +24460,16 @@
     "motivering": "Salsa, guacamole (CALITO): inlagt/delikatess",
     "updated": "2026-10-25"
   },
+  "salsa~santa maria": {
+    "kategori": "sas_dressing",
+    "form": "konserv",
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tacosalsa på burk",
+    "updated": "2026-12-28"
+  },
   "salsiccia chorizo~garant": {
     "kategori": "charkuterier",
     "form": null,
@@ -24334,6 +24761,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-08-31"
+  },
+  "schalottenlok~garant sverige frankrike": {
+    "kategori": "lok",
+    "form": "farsk",
+    "varutyp": "lok",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk schalottenlök",
+    "updated": "2026-12-28"
   },
   "schampo balsam duschcreme~barnangen": {
     "kategori": "hygien",
@@ -26531,6 +26968,16 @@
     "kalla": "regel",
     "updated": "2026-08-28"
   },
+  "spetskal~nederlanderna": {
+    "kategori": "gronsaker",
+    "form": "farsk",
+    "varutyp": "gronsaker",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk spetskål i lösvikt",
+    "updated": "2026-12-28"
+  },
   "spetspaprika~klass 1": {
     "kategori": "gronsaker",
     "form": "farsk",
@@ -26983,6 +27430,16 @@
     "updated": "2026-11-09",
     "motivering": "Svensk blandfärs (Smak av Gotland) ska vara fars_kottbullar"
   },
+  "svensk entrecte~scan": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Rå entrecôte av nöt",
+    "updated": "2026-12-28"
+  },
   "svensk flaskfars~garant": {
     "kategori": "fars_kottbullar",
     "form": null,
@@ -27039,6 +27496,16 @@
     "kalla": "model",
     "updated": "2026-11-09",
     "motivering": "Svensk fläskkotlett (Scan) ska vara kott"
+  },
+  "svensk flaskytterfil~dalsjofors": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Rå fläskfilé",
+    "updated": "2026-12-28"
   },
   "svensk flaskytterfil~nybergs deli": {
     "kategori": "kott",
@@ -27529,6 +27996,16 @@
     "kalla": "regel",
     "updated": "2026-08-28"
   },
+  "taco dip~banderos": {
+    "kategori": "sas_dressing",
+    "form": null,
+    "varutyp": "sas_dressing",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kall dippsås till tacos",
+    "updated": "2026-12-28"
+  },
   "taco kryddmix 3pack~santa maria": {
     "kategori": "kryddor_buljong",
     "form": "torr",
@@ -27634,6 +28111,16 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Tacokryddmix (BANDEROS): kryddor buljong stämmer"
+  },
+  "tacokryddmix~santa maria": {
+    "kategori": "kryddor_buljong",
+    "form": "torr",
+    "varutyp": "kryddor_buljong",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kryddblandning för tacos",
+    "updated": "2026-12-28"
   },
   "tacosas tortilla 8pack~santa maria": {
     "kategori": "sas_dressing",
@@ -27923,6 +28410,16 @@
     "kalla": "regel",
     "updated": "2026-07-31"
   },
+  "tapas~paul och thom": {
+    "kategori": "charkuterier",
+    "form": "kyld",
+    "varutyp": "charkuterier",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tråg med chark och ost enligt bild",
+    "updated": "2026-12-28"
+  },
   "tapas~prime patrol paul och thom": {
     "kategori": "inlagt_delikatess",
     "form": "torr",
@@ -27992,12 +28489,13 @@
   },
   "tbone steak~blue smoke": {
     "kategori": "kott",
-    "form": null,
+    "form": "fryst",
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-07-17"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fryst T-bone av nöt",
+    "updated": "2026-12-28"
   },
   "te 17pack~arvid nordquist": {
     "kategori": "kaffe_te",
@@ -28086,6 +28584,16 @@
     "kalla": "model",
     "motivering": "Majschips i påse, tilltugg",
     "updated": "2026-12-26"
+  },
+  "tex mex kryddmix~santa maria": {
+    "kategori": "kryddor_buljong",
+    "form": "torr",
+    "varutyp": "kryddor_buljong",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Kryddblandning för tex-mex",
+    "updated": "2026-12-28"
   },
   "tex mex matchips~ica": {
     "kategori": "chips_snacks",
@@ -28387,6 +28895,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "tomahawk~premium butcher": {
+    "kategori": "kott",
+    "form": "farsk",
+    "varutyp": "kott",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Tomahawk är en biff med revben",
+    "updated": "2026-12-28"
+  },
   "tomahawk~prime": {
     "kategori": "kott",
     "form": null,
@@ -28535,6 +29053,16 @@
     "kalla": "regel",
     "updated": "2026-07-17"
   },
+  "tonfisk steaks~nordic seafood": {
+    "kategori": "fisk",
+    "form": "fryst",
+    "varutyp": "fisk",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta tonfiskbiffar",
+    "updated": "2026-12-28"
+  },
   "tonfisk vatten 3x80g~garant 240": {
     "kategori": "fisk",
     "form": null,
@@ -28640,6 +29168,16 @@
     "markeringar": [],
     "updated": "2026-10-24"
   },
+  "torskfil 3pack~findus": {
+    "kategori": "fisk",
+    "form": "fryst",
+    "varutyp": "fisk",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Fryst torskfilé från Findus",
+    "updated": "2026-12-28"
+  },
   "torskfil i bitar~royal greenland": {
     "kategori": "fisk",
     "form": "fryst",
@@ -28742,9 +29280,10 @@
     "form": null,
     "varutyp": "frallor_tunnbrod",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-08-28"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Mjuka tortillabröd",
+    "updated": "2026-12-28"
   },
   "tortilla original chips tacosas~santa maria": {
     "kategori": "sas_dressing",
@@ -29401,6 +29940,16 @@
     "motivering": "Vannameiräkor (Leröy): skaldjur",
     "updated": "2026-10-25"
   },
+  "vannameirakor~miramar": {
+    "kategori": "skaldjur",
+    "form": "fryst",
+    "varutyp": "skaldjur",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta vannameiräkor",
+    "updated": "2026-12-28"
+  },
   "varmeljus stora~ica": {
     "kategori": "ovrigt",
     "form": null,
@@ -29428,6 +29977,16 @@
     "kalla": "model",
     "updated": "2026-10-26",
     "motivering": "Varmkorv, wienerkorv (Lithells): korv stämmer"
+  },
+  "varmkorv~garant": {
+    "kategori": "korv",
+    "form": "kyld",
+    "varutyp": "korv",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Korv för korv med bröd",
+    "updated": "2026-12-28"
   },
   "varmkorv~lithells": {
     "kategori": "korv",
@@ -30110,6 +30669,16 @@
     "confidence": "lag",
     "kalla": "regel",
     "updated": "2026-07-17"
+  },
+  "vitloksbaguette 2pack~garant": {
+    "kategori": "frallor_tunnbrod",
+    "form": "fryst",
+    "varutyp": "frallor_tunnbrod",
+    "markeringar": [],
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Frysta vitlöksbaguetter",
+    "updated": "2026-12-28"
   },
   "vitloksbaguetter 2pack~garant": {
     "kategori": "frallor_tunnbrod",
