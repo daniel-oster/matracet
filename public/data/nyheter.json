@@ -1,6 +1,17 @@
 {
   "nyheter": [
     {
+      "id": "erbjudanden-2026-12-29T12:33:29.555Z",
+      "datum": "2026-12-29T12:33:29.555Z",
+      "titel": "Nya fynd",
+      "rader": [
+        "Willys: 1 nya – Färsk oxfilé",
+        "Hemköp: 1 nya – Parmigiano Reggiano"
+      ],
+      "notis": true,
+      "vy": "fynd"
+    },
+    {
       "id": "erbjudanden-2026-12-28T13:07:33.538Z",
       "datum": "2026-12-28T13:07:33.538Z",
       "titel": "Veckans erbjudanden v.53",
