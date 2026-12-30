@@ -7849,12 +7849,13 @@
   },
   "farsk oxfil~premium butcher": {
     "kategori": "kott",
-    "form": null,
+    "form": "farsk",
     "varutyp": "kott",
     "markeringar": [],
-    "confidence": "lag",
-    "kalla": "regel",
-    "updated": "2026-12-29"
+    "confidence": "hog",
+    "kalla": "model",
+    "motivering": "Färsk hel oxfilé, styckdetalj av nöt: rått kött.",
+    "updated": "2026-12-30"
   },
   "farsk panerad schnitzel~ica ursprung sverige": {
     "kategori": "enportionsratt",
