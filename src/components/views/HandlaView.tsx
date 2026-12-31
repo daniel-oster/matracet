@@ -3,7 +3,7 @@ import { useOfferRefLookup } from '../../hooks/useOffers'
 import { useShoppingList } from '../../hooks/useShoppingList'
 import { addSyncTask } from '../../hooks/useSyncTasks'
 import { STORES } from '../../lib/bevaka'
-import { buildShoppingListText, formatOfferWeek, formatShopLine } from '../../lib/shoppingList'
+import { buildShoppingListText, formatOfferWeek, formatShopLine, shoppingAmount } from '../../lib/shoppingList'
 import { groupByAisle } from '../../lib/storeOrder'
 import TopBar from '../TopBar'
 
@@ -60,7 +60,7 @@ export default function HandlaView({ onBack }: Props) {
     return {
       id: m.id,
       vara: m.vara,
-      main: m.amount ? `${m.amount} ${m.vara}` : m.vara,
+      main: m.amount ? `${shoppingAmount(m.amount, m.vara)} ${m.vara}` : m.vara,
       why: m.source,
       offerLabel: offer ? [offer.marke, offer.storlek].filter(Boolean).join(' · ') || undefined : undefined,
       price: offer?.pris_text,
@@ -83,7 +83,7 @@ export default function HandlaView({ onBack }: Props) {
   const removedRows: { id: string; main: string; restoreId: string }[] = removedManual.map(m => ({
     id: m.id,
     restoreId: m.id,
-    main: m.amount ? `${m.amount} ${m.vara}` : m.vara,
+    main: m.amount ? `${shoppingAmount(m.amount, m.vara)} ${m.vara}` : m.vara,
   }))
 
   const fullText = buildShoppingListText({

@@ -3,6 +3,39 @@ export function formatAmount(mangd: number, enhet: string): string {
   return enhet ? `${n} ${enhet}` : `${n}`
 }
 
+/** Singular and plural of the units that are bought whole. */
+const WHOLE_UNITS = [
+  ['st', 'st'], ['burk', 'burkar'], ['kruka', 'krukor'], ['ask', 'askar'], ['flaska', 'flaskor'],
+  ['skiva', 'skivor'], ['blad', 'blad'], ['klyfta', 'klyftor'], ['kvist', 'kvistar'], ['port', 'port'],
+]
+const DL_PER: Record<string, number> = { l: 10, dl: 1, msk: 0.15, tsk: 0.05 }
+
+/** An amount as shown on the shopping list: rounded up to something you can buy or measure
+ *  ("1.8 burk" -> "2 burkar", "4.5 dl + 1 msk" -> "5 dl"). The stored amount keeps the exact
+ *  value; anything not recognised is shown as it is. */
+export function shoppingAmount(amount: string, vara: string): string {
+  const parts = amount.split(' + ').map(part => {
+    const m = /^(\d+(?:[.,]\d+)?) (\S+)$/.exec(part)
+    return m ? { n: Number(m[1].replace(',', '.')), unit: m[2] } : null
+  })
+  if (parts.some(p => !p)) return amount
+  const known = parts as { n: number; unit: string }[]
+  const roundUp = (n: number, step: number) => Math.ceil(n / step - 1e-9) * step
+  if (known.length > 1 && known.every(p => p.unit in DL_PER)) {
+    return `${roundUp(known.reduce((sum, p) => sum + p.n * DL_PER[p.unit], 0), 0.5)} dl`
+  }
+  return known.map(({ n, unit }) => {
+    const forms = WHOLE_UNITS.find(f => f.includes(unit))
+    if (forms) {
+      const whole = roundUp(n, 1)
+      const text = `${whole} ${forms[whole === 1 ? 0 : 1]}`
+      return forms[0] === 'skiva' && /bröd/i.test(vara) ? `minst ${text}` : text
+    }
+    if (unit === 'dl') return `${roundUp(n, 0.5)} dl`
+    return `${roundUp(n, 1)} ${unit}`
+  }).join(' + ')
+}
+
 /** "2026-W29" -> "v.29 · 2026" — same display format FyndView uses for offer weeks. */
 export function formatOfferWeek(vecka: string): string {
   const [year, wk] = vecka.split('-W')

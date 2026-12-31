@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { buildShoppingListText, formatOfferWeek, formatShopLine, mergeRecipeIngredients } from './shoppingList'
+import { buildShoppingListText, formatOfferWeek, formatShopLine, mergeRecipeIngredients, shoppingAmount } from './shoppingList'
 
 describe('formatShopLine', () => {
   it('appends why and price only when given', () => {
@@ -51,5 +51,22 @@ describe('mergeRecipeIngredients', () => {
     expect(rows[0].amount).toContain('10')
     expect(rows[0].source).toBe('A, B')
     expect(rows[1].amount).toContain('+')
+  })
+})
+
+describe('shoppingAmount', () => {
+  it('rounds up to whole things and fixes plurals', () => {
+    expect(shoppingAmount('1.8 burk', 'tångkaviar')).toBe('2 burkar')
+    expect(shoppingAmount('0.8 kruka', 'mynta')).toBe('1 kruka')
+    expect(shoppingAmount('1 burkar', 'tonfisk')).toBe('1 burk')
+    expect(shoppingAmount('0.3 st', 'röd paprika')).toBe('1 st')
+    expect(shoppingAmount('15 skivor', 'rostbröd')).toBe('minst 15 skivor')
+    expect(shoppingAmount('6 skivor', 'rökt skinka')).toBe('6 skivor')
+  })
+  it('adds up mixed volumes and leaves unknown text alone', () => {
+    expect(shoppingAmount('4.5 dl + 1 msk', 'crème fraîche')).toBe('5 dl')
+    expect(shoppingAmount('0.5 msk', 'smör')).toBe('1 msk')
+    expect(shoppingAmount('75 g', 'rökt lax')).toBe('75 g')
+    expect(shoppingAmount('efter smak', 'salt')).toBe('efter smak')
   })
 })
