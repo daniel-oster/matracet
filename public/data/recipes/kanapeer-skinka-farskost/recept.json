@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "slug": "kanapeer-skinka-farskost",
+  "nummer": 145,
+  "namn": "Skinkrullar med färskost på gurka",
+  "tid_min": 15,
+  "portioner": 12,
+  "kategorier": [
+    "kott"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "gurka",
+      "mangd": 1,
+      "enhet": "st"
+    },
+    {
+      "vara": "rökt skinka i skivor",
+      "mangd": 6,
+      "enhet": "skivor"
+    },
+    {
+      "vara": "färskost naturell",
+      "mangd": 100,
+      "enhet": "g"
+    },
+    {
+      "vara": "dijonsenap",
+      "mangd": 1,
+      "enhet": "tsk"
+    },
+    {
+      "vara": "gräslök",
+      "mangd": 0.5,
+      "enhet": "kruka"
+    },
+    {
+      "vara": "körsbärstomater",
+      "mangd": 6,
+      "enhet": "st"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Rör ihop färskost, senap och klippt gräslök.",
+    "Bred ett tunt lager på skinkskivorna, rulla ihop och dela varje rulle på mitten.",
+    "Skär gurkan i 12 tjocka skivor. Sätt en skinkrulle och en halv tomat på varje med en tandpetare."
+  ],
+  "tips": "Ett bra alternativ för den som inte vill ha lax.",
+  "komplett": true
+}

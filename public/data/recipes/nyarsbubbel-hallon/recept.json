@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "slug": "nyarsbubbel-hallon",
+  "nummer": 148,
+  "namn": "Alkoholfritt nyårsbubbel med hallon",
+  "tid_min": 5,
+  "portioner": 6,
+  "kategorier": [
+    "vegansk",
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "dryck"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "alkoholfritt mousserande, väl kylt",
+      "mangd": 1,
+      "enhet": "flaska"
+    },
+    {
+      "vara": "frysta hallon",
+      "mangd": 2,
+      "enhet": "dl"
+    },
+    {
+      "vara": "citron",
+      "mangd": 0.5,
+      "enhet": "st"
+    },
+    {
+      "vara": "mynta",
+      "mangd": 1,
+      "enhet": "kruka"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Lägg några frysta hallon i varje glas och pressa i några droppar citron.",
+    "Fyll på med kylt mousserande precis före skålen och stick ner ett myntablad."
+  ],
+  "tips": "Vuxna kan förstås välja ett vanligt mousserande.",
+  "komplett": true
+}

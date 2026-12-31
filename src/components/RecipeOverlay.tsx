@@ -264,7 +264,7 @@ export default function RecipeOverlay({ slug, onClose }: Props) {
       </div>
 
       {pickerOpen && recipe && (
-        <IngredientPickerModal recipe={recipe} onClose={() => setPickerOpen(false)} />
+        <IngredientPickerModal recipes={[recipe]} title={recipe.namn} onClose={() => setPickerOpen(false)} />
       )}
     </div>
   )

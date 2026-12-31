@@ -135,6 +135,15 @@ export default function Hub({ weekLabel, rollingDays, recipeIndex, meals, dayPla
           </button>
         </div>
 
+        <button className="hub-primary hub-primary--fest" onClick={() => onNavigate('fest')}>
+          <span className="hub-primary-icon">🥂</span>
+          <span>
+            <div className="hub-primary-title">Festmiddag</div>
+            <div className="hub-primary-sub">Hela menyer, t.ex. nyår</div>
+          </span>
+          <span className="hub-primary-arrow">→</span>
+        </button>
+
         <BevakaGlance onOpen={() => onNavigate('bevaka')} />
 
         <button

@@ -11,6 +11,7 @@ const NAV_ITEMS: { screen: TabName; emoji: string; label: string }[] = [
   { screen: 'bevaka', emoji: '🔔', label: 'Bevaka' },
   { screen: 'anteckningar', emoji: '📝', label: 'Anteckningar' },
   { screen: 'historik', emoji: '📜', label: 'Historik' },
+  { screen: 'fest', emoji: '🥂', label: 'Festmiddag' },
   { screen: 'nytt', emoji: '📣', label: 'Nytt' },
   { screen: 'hantera', emoji: '⚙️', label: 'Hantera appen' },
 ]

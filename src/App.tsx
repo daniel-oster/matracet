@@ -21,6 +21,7 @@ import SkafferiView from './components/views/SkafferiView'
 import HistorikView from './components/views/HistorikView'
 import HanteraView from './components/views/HanteraView'
 import NyttView from './components/views/NyttView'
+import FestView from './components/views/FestView'
 import RecipeOverlay from './components/RecipeOverlay'
 import FloatingNav from './components/FloatingNav'
 import { resolvePresenceRange, addDays } from './presence/resolver'
@@ -363,6 +364,7 @@ export default function App() {
           onOpenRecipe={setOverlaySlug}
         />
       )}
+      {screen === 'fest' && <FestView onBack={toHub} recipeIndex={recipeIndex} onOpenRecipe={setOverlaySlug} />}
       {screen === 'hantera' && <HanteraView onBack={backFrom('hantera')} />}
       {screen === 'nytt' && <NyttView onBack={toHub} onNavigate={navigate} />}
 

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "slug": "kanapeer-tangkaviar-gurka",
+  "nummer": 146,
+  "namn": "Gurkbitar med citronfraiche och tångkaviar",
+  "tid_min": 10,
+  "portioner": 12,
+  "kategorier": [
+    "vegansk",
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "gurka",
+      "mangd": 1,
+      "enhet": "st"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 1,
+      "enhet": "dl"
+    },
+    {
+      "vara": "citron",
+      "mangd": 0.5,
+      "enhet": "st"
+    },
+    {
+      "vara": "tångkaviar",
+      "mangd": 0.5,
+      "enhet": "burk"
+    },
+    {
+      "vara": "dill",
+      "mangd": 0.25,
+      "enhet": "kruka"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Skär gurkan i 12 skivor, cirka 2 cm tjocka. Gröp ur en liten grop i varje med en tesked.",
+    "Rör ihop crème fraîche med rivet citronskal och en nypa salt.",
+    "Fyll groparna strax före servering, toppa med tångkaviar och dill."
+  ],
+  "tips": "Med Oatly iMat Fraiche blir de helt veganska.",
+  "komplett": true
+}

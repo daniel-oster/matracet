@@ -1436,6 +1436,80 @@
       "kategorier": [
         "kott"
       ]
+    },
+    {
+      "slug": "smorgastarta-tonfisk-honokaka",
+      "nummer": 143,
+      "namn": "Smörgåstårta på hönökaka med tonfisk, ägg och tångkaviar",
+      "tid_min": 60,
+      "kategorier": [
+        "fisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "kanapeer-rokt-lax",
+      "nummer": 144,
+      "namn": "Kanapéer med rökt lax och pepparrot",
+      "tid_min": 20,
+      "kategorier": [
+        "fisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "kanapeer-skinka-farskost",
+      "nummer": 145,
+      "namn": "Skinkrullar med färskost på gurka",
+      "tid_min": 15,
+      "kategorier": [
+        "kott"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "kanapeer-tangkaviar-gurka",
+      "nummer": 146,
+      "namn": "Gurkbitar med citronfraiche och tångkaviar",
+      "tid_min": 10,
+      "kategorier": [
+        "vegansk",
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "fyllda-agghalvor",
+      "nummer": 147,
+      "namn": "Fyllda ägghalvor",
+      "tid_min": 25,
+      "kategorier": [
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "nyarsbubbel-hallon",
+      "nummer": 148,
+      "namn": "Alkoholfritt nyårsbubbel med hallon",
+      "tid_min": 5,
+      "kategorier": [
+        "vegansk",
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
     }
   ]
 }

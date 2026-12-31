@@ -47,3 +47,25 @@ export function buildShoppingListText({ weekLabel, lines, removedLabels }: Shopp
 
   return out.join('\n').trim()
 }
+
+/** The ingredients of one or more recipes as shopping rows: the same item in the same unit is
+ *  summed (the list dedupes by name, so unmerged rows would silently lose amounts). */
+export function mergeRecipeIngredients(
+  recipes: { namn: string; ingredienser: { vara: string; mangd: number; enhet: string }[] }[],
+): { vara: string; amount: string; source: string }[] {
+  const byName = new Map<string, { vara: string; units: Map<string, number>; sources: Set<string> }>()
+  for (const recipe of recipes) {
+    for (const ing of recipe.ingredienser) {
+      const key = ing.vara.trim().toLowerCase()
+      const row = byName.get(key) ?? { vara: ing.vara, units: new Map<string, number>(), sources: new Set<string>() }
+      row.units.set(ing.enhet, (row.units.get(ing.enhet) ?? 0) + ing.mangd)
+      row.sources.add(recipe.namn)
+      byName.set(key, row)
+    }
+  }
+  return [...byName.values()].map(row => ({
+    vara: row.vara,
+    amount: [...row.units].map(([enhet, mangd]) => formatAmount(mangd, enhet)).join(' + '),
+    source: [...row.sources].join(', '),
+  }))
+}

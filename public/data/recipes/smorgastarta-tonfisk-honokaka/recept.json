@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "slug": "smorgastarta-tonfisk-honokaka",
+  "nummer": 143,
+  "namn": "Smörgåstårta på hönökaka med tonfisk, ägg och tångkaviar",
+  "tid_min": 60,
+  "portioner": 8,
+  "kategorier": [
+    "fisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "smörgåstårta"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "hönökaka (halvmånar)",
+      "mangd": 6,
+      "enhet": "st",
+      "grupp": "bröd"
+    },
+    {
+      "vara": "tonfisk i vatten",
+      "mangd": 2,
+      "enhet": "burkar",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 2,
+      "enhet": "dl",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 1,
+      "enhet": "dl",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "rödlök",
+      "mangd": 0.5,
+      "enhet": "st",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "citron",
+      "mangd": 0.5,
+      "enhet": "st",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "dill",
+      "mangd": 0.5,
+      "enhet": "kruka",
+      "grupp": "tonfiskröra"
+    },
+    {
+      "vara": "ägg",
+      "mangd": 4,
+      "enhet": "st",
+      "grupp": "äggröra"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 1,
+      "enhet": "dl",
+      "grupp": "äggröra"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 0.5,
+      "enhet": "dl",
+      "grupp": "äggröra"
+    },
+    {
+      "vara": "gräslök",
+      "mangd": 0.5,
+      "enhet": "kruka",
+      "grupp": "äggröra"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 2,
+      "enhet": "dl",
+      "grupp": "topping"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 0.5,
+      "enhet": "dl",
+      "grupp": "topping"
+    },
+    {
+      "vara": "ägg",
+      "mangd": 3,
+      "enhet": "st",
+      "grupp": "garnering"
+    },
+    {
+      "vara": "tångkaviar",
+      "mangd": 1,
+      "enhet": "burk",
+      "grupp": "garnering"
+    },
+    {
+      "vara": "gurka",
+      "mangd": 1,
+      "enhet": "st",
+      "grupp": "garnering"
+    },
+    {
+      "vara": "fänkål",
+      "mangd": 0.5,
+      "enhet": "st",
+      "grupp": "garnering"
+    },
+    {
+      "vara": "citron",
+      "mangd": 0.5,
+      "enhet": "st",
+      "grupp": "garnering"
+    },
+    {
+      "vara": "dill",
+      "mangd": 0.5,
+      "enhet": "kruka",
+      "grupp": "garnering"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Koka alla 7 ägg i 9–10 minuter, kyl i kallt vatten och skala.",
+    "Tonfiskröran: låt tonfisken rinna av ordentligt. Blanda med crème fraîche, majonnäs, finhackad rödlök, hackad dill, lite rivet citronskal och en skvätt citronsaft. Salta och peppra.",
+    "Äggröran: hacka 4 av äggen och blanda med crème fraîche, majonnäs och klippt gräslök. Salta och peppra.",
+    "Lägg två halvmånar mot varandra på ett fat så de blir en rund botten. Bred på all tonfiskröra.",
+    "Lägg på nästa två halvor (vänd skarven ett kvarts varv så tårtan håller ihop) och bred på all äggröra. Lägg sist de två sista halvorna och tryck till lätt.",
+    "Plasta in och låt stå i kylen minst 2 timmar, gärna längre.",
+    "Rör ihop toppingen av crème fraîche och majonnäs och bred över ovansidan och kanterna.",
+    "Garnera strax före servering. Dela ytan i fält så att ägget inte hamnar överallt: ett fält med ägghalvor eller ägg i skivor, ett med tunna gurkskivor, ett med tunt hyvlad fänkål. Klicka tångkaviar mellan fälten och toppa med dill och citronklyftor."
+  ],
+  "tips": "Gör tårtan på förmiddagen eller tidigt på eftermiddagen så hinner den dra. Vill någon slippa ägg helt: gör en liten egen tårta på en halva med bara tonfiskröran innan du blandar in ägg någonstans.",
+  "komplett": true
+}

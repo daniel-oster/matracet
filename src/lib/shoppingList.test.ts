@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { buildShoppingListText, formatOfferWeek, formatShopLine } from './shoppingList'
+import { buildShoppingListText, formatOfferWeek, formatShopLine, mergeRecipeIngredients } from './shoppingList'
 
 describe('formatShopLine', () => {
   it('appends why and price only when given', () => {
@@ -38,5 +38,18 @@ describe('buildShoppingListText', () => {
   it('shows an empty-list marker when nothing is left', () => {
     const text = buildShoppingListText({ weekLabel: 'v.27', lines: [], removedLabels: [] })
     expect(text).toContain('Listan är tom')
+  })
+})
+
+describe('mergeRecipeIngredients', () => {
+  it('sums the same item and unit across recipes and keeps different units apart', () => {
+    const rows = mergeRecipeIngredients([
+      { namn: 'A', ingredienser: [{ vara: 'ägg', mangd: 4, enhet: 'st' }, { vara: 'dill', mangd: 1, enhet: 'kruka' }] },
+      { namn: 'B', ingredienser: [{ vara: 'Ägg', mangd: 6, enhet: 'st' }, { vara: 'dill', mangd: 2, enhet: 'msk' }] },
+    ])
+    expect(rows).toHaveLength(2)
+    expect(rows[0].amount).toContain('10')
+    expect(rows[0].source).toBe('A, B')
+    expect(rows[1].amount).toContain('+')
   })
 })

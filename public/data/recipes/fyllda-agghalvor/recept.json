@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "slug": "fyllda-agghalvor",
+  "nummer": 147,
+  "namn": "Fyllda ägghalvor",
+  "tid_min": 25,
+  "portioner": 12,
+  "kategorier": [
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "ägg",
+      "mangd": 6,
+      "enhet": "st"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 3,
+      "enhet": "msk"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 2,
+      "enhet": "msk"
+    },
+    {
+      "vara": "dijonsenap",
+      "mangd": 1,
+      "enhet": "tsk"
+    },
+    {
+      "vara": "tångkaviar",
+      "mangd": 0.5,
+      "enhet": "burk"
+    },
+    {
+      "vara": "dill",
+      "mangd": 0.25,
+      "enhet": "kruka"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Koka äggen i 9–10 minuter, kyl i kallt vatten, skala och dela på längden.",
+    "Ta ur gulorna och mosa dem med majonnäs, crème fraîche, senap, salt och peppar.",
+    "Klicka tillbaka fyllningen i vitorna och toppa med tångkaviar och dill."
+  ],
+  "tips": "Koka dem i samma vända som äggen till smörgåstårtan.",
+  "komplett": true
+}

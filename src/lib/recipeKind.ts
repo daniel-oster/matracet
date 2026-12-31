@@ -13,7 +13,7 @@ import type { RecipeIndexEntry } from '../types'
  * Note "festligt" is deliberately NOT in here: a festive *dinner* is still a dinner. Only
  * the tags that mean "this is not a main meal at all" gate planning.
  */
-export const NON_MEAL_TAGS = ['bakning', 'bakverk', 'efterrätt', 'dessert', 'fika', 'godis']
+export const NON_MEAL_TAGS = ['bakning', 'bakverk', 'efterrätt', 'dessert', 'fika', 'godis', 'festmat']
 
 /**
  * True when a recipe is baking/dessert/fika rather than a plannable meal.
@@ -38,5 +38,6 @@ export function nonMealLabel(entry: RecipeIndexEntry): string | null {
   if (!isNonMealRecipe(entry)) return null
   const tags = entry.taggar ?? []
   if (tags.includes('bakning') || tags.includes('bakverk')) return '🧁 Bakning'
+  if (tags.includes('festmat')) return '🥂 Festmat'
   return '🍰 Efterrätt'
 }

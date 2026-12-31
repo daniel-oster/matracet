@@ -1,4 +1,4 @@
-export type TabName = 'veckan' | 'handla' | 'recept' | 'familj' | 'anteckningar' | 'fynd' | 'bevaka' | 'skafferi' | 'historik' | 'hantera' | 'nytt'
+export type TabName = 'veckan' | 'handla' | 'recept' | 'familj' | 'anteckningar' | 'fynd' | 'bevaka' | 'skafferi' | 'historik' | 'fest' | 'hantera' | 'nytt'
 export type ScreenName = 'hub' | TabName
 export type MealKind = 'lunch' | 'dinner'
 

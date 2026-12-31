@@ -3,10 +3,12 @@ import { Recipe } from '../types'
 import { usePantry } from '../hooks/usePantry'
 import { useShoppingList } from '../hooks/useShoppingList'
 import { useEscapeToClose } from '../hooks/useEscapeToClose'
-import { formatAmount } from '../lib/shoppingList'
+import { mergeRecipeIngredients } from '../lib/shoppingList'
 
 interface Props {
-  recipe: Recipe
+  /** One recipe, or a whole party menu — shared ingredients are summed into one row. */
+  recipes: Recipe[]
+  title: string
   onClose: () => void
 }
 
@@ -14,7 +16,8 @@ interface Props {
  * shopping list without the user reviewing and confirming exactly which ingredients they
  * want, per this app's manual-only shopping list philosophy (see CLAUDE.md). Items already
  * covered by pantry.json start unchecked as a helpful default, not a hidden skip. */
-export default function IngredientPickerModal({ recipe, onClose }: Props) {
+export default function IngredientPickerModal({ recipes, title, onClose }: Props) {
+  const items = mergeRecipeIngredients(recipes)
   useEscapeToClose(onClose)
   const pantry = usePantry()
   const { addOrRestoreByName } = useShoppingList()
@@ -30,7 +33,7 @@ export default function IngredientPickerModal({ recipe, onClose }: Props) {
   // arrives, uncheck the staples exactly once (a ref guard, not a pantrySkip-size check,
   // since a household with zero pantry staples would otherwise re-run this every render).
   const [checked, setChecked] = useState<Set<number>>(
-    () => new Set(recipe.ingredienser.map((_, i) => i)),
+    () => new Set(items.map((_, i) => i)),
   )
   const appliedPantrySkip = useRef(false)
   useEffect(() => {
@@ -38,7 +41,7 @@ export default function IngredientPickerModal({ recipe, onClose }: Props) {
     appliedPantrySkip.current = true
     setChecked(prev => {
       const next = new Set(prev)
-      recipe.ingredienser.forEach((ing, i) => {
+      items.forEach((ing, i) => {
         if (pantrySkip.has(ing.vara.trim().toLowerCase())) next.delete(i)
       })
       return next
@@ -55,9 +58,9 @@ export default function IngredientPickerModal({ recipe, onClose }: Props) {
   }
 
   function confirm() {
-    recipe.ingredienser.forEach((ing, i) => {
+    items.forEach((ing, i) => {
       if (!checked.has(i)) return
-      addOrRestoreByName(ing.vara, { amount: formatAmount(ing.mangd, ing.enhet), source: recipe.namn })
+      addOrRestoreByName(ing.vara, { amount: ing.amount, source: ing.source })
     })
     onClose()
   }
@@ -66,14 +69,14 @@ export default function IngredientPickerModal({ recipe, onClose }: Props) {
     <div className="ingpick-backdrop" onClick={e => { if (e.target === e.currentTarget) onClose() }}>
       <div className="ingpick-panel">
         <div className="ingpick-title">Lägg till i inköpslistan</div>
-        <div className="ingpick-sub">{recipe.namn} — bocka ur det du inte behöver</div>
+        <div className="ingpick-sub">{title} — bocka ur det du inte behöver</div>
         <div className="ingpick-list">
-          {recipe.ingredienser.map((ing, i) => {
+          {items.map((ing, i) => {
             const isSkip = pantrySkip.has(ing.vara.trim().toLowerCase())
             return (
               <label className="ingpick-row" key={i}>
                 <input type="checkbox" checked={checked.has(i)} onChange={() => toggle(i)} />
-                <span className="ingpick-row-name">{formatAmount(ing.mangd, ing.enhet)} {ing.vara}</span>
+                <span className="ingpick-row-name">{ing.amount} {ing.vara}</span>
                 {isSkip && <span className="ingpick-row-note">redan hemma</span>}
               </label>
             )
