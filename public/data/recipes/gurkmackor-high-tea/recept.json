@@ -4,7 +4,7 @@
   "nummer": 151,
   "namn": "Gurkmackor som till engelskt te",
   "tid_min": 15,
-  "portioner": 6,
+  "portioner": 3,
   "kategorier": [
     "vegetarisk"
   ],
@@ -24,22 +24,22 @@
   "ingredienser": [
     {
       "vara": "rostbröd",
-      "mangd": 4,
+      "mangd": 2,
       "enhet": "skivor"
     },
     {
       "vara": "gurka",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "st"
     },
     {
       "vara": "färskost naturell",
-      "mangd": 75,
+      "mangd": 50,
       "enhet": "g"
     },
     {
       "vara": "mynta",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "kruka"
     },
     {
@@ -52,8 +52,8 @@
   "instruktioner": [
     "Hyvla gurkan tunt, salta lätt och låt ligga 10 minuter. Torka av ordentligt.",
     "Blanda färskosten med finhackad mynta och rivet citronskal.",
-    "Bred på alla skivorna. Lägg gurka på två av dem och lägg på de andra som lock.",
-    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
+    "Bred på båda skivorna. Lägg gurka på den ena och den andra som lock.",
+    "Skär bort kanterna och skär i 3 fingrar. Dela dem på mitten om ni vill ha 6 små bitar."
   ],
   "tips": "Dill går bra i stället för mynta.",
   "komplett": true

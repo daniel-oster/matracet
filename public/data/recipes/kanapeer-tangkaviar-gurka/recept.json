@@ -4,7 +4,7 @@
   "nummer": 146,
   "namn": "Gurkbitar med citronfraiche och tångkaviar",
   "tid_min": 10,
-  "portioner": 12,
+  "portioner": 3,
   "kategorier": [
     "vegansk",
     "vegetarisk"
@@ -24,22 +24,22 @@
   "ingredienser": [
     {
       "vara": "gurka",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "st"
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "dl"
     },
     {
       "vara": "citron",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "st"
     },
     {
       "vara": "tångkaviar",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "burk"
     },
     {
@@ -50,7 +50,7 @@
   ],
   "varianter": {},
   "instruktioner": [
-    "Skär gurkan i 12 skivor, cirka 2 cm tjocka. Gröp ur en liten grop i varje med en tesked.",
+    "Skär gurkan i 6 skivor, cirka 2 cm tjocka. Gröp ur en liten grop i varje med en tesked.",
     "Rör ihop crème fraîche med rivet citronskal och en nypa salt.",
     "Fyll groparna strax före servering, toppa med tångkaviar och dill."
   ],

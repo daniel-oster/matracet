@@ -4,7 +4,7 @@
   "nummer": 153,
   "namn": "Småmackor med paprika och gräslök",
   "tid_min": 10,
-  "portioner": 6,
+  "portioner": 3,
   "kategorier": [
     "vegetarisk"
   ],
@@ -24,35 +24,35 @@
   "ingredienser": [
     {
       "vara": "rostbröd",
-      "mangd": 4,
+      "mangd": 2,
       "enhet": "skivor"
     },
     {
       "vara": "majonnäs",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "msk"
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "dl"
     },
     {
       "vara": "röd paprika",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "st"
     },
     {
       "vara": "gräslök",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "kruka"
     }
   ],
   "varianter": {},
   "instruktioner": [
     "Rör ihop majonnäs, crème fraîche och klippt gräslök. Salta och peppra.",
-    "Bred på alla skivorna. Lägg tunt strimlad paprika på två av dem och lägg på de andra som lock.",
-    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
+    "Bred på alla skivorna. Lägg tunt strimlad paprika på en av dem och lägg på den andra som lock.",
+    "Skär bort kanterna och skär i 3 fingrar. Dela dem på mitten om ni vill ha 6 små bitar."
   ],
   "komplett": true
 }

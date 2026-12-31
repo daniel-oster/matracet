@@ -4,7 +4,7 @@
   "nummer": 143,
   "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och tångkaviar",
   "tid_min": 45,
-  "portioner": 6,
+  "portioner": 3,
   "kategorier": [
     "fisk"
   ],
@@ -29,19 +29,19 @@
     },
     {
       "vara": "tonfisk i vatten",
-      "mangd": 2,
+      "mangd": 1,
       "enhet": "burkar",
       "grupp": "tonfiskröra"
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
-      "mangd": 1,
+      "mangd": 0.75,
       "enhet": "dl",
       "grupp": "tonfiskröra"
     },
     {
       "vara": "majonnäs",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "dl",
       "grupp": "tonfiskröra"
     },
@@ -65,43 +65,43 @@
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
-      "mangd": 2,
+      "mangd": 1.5,
       "enhet": "dl",
       "grupp": "tångkaviarröra"
     },
     {
       "vara": "tångkaviar",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "burk",
       "grupp": "tångkaviarröra"
     },
     {
       "vara": "gurka",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "st",
       "grupp": "tångkaviarröra"
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
-      "mangd": 1.5,
+      "mangd": 1,
       "enhet": "dl",
       "grupp": "topping"
     },
     {
       "vara": "majonnäs",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "dl",
       "grupp": "topping"
     },
     {
       "vara": "ägg",
-      "mangd": 3,
+      "mangd": 2,
       "enhet": "st",
       "grupp": "garnering"
     },
     {
       "vara": "tångkaviar",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "burk",
       "grupp": "garnering"
     },

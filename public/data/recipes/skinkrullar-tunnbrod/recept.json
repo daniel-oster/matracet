@@ -4,7 +4,7 @@
   "nummer": 150,
   "namn": "Skinkrullar på tunnbröd",
   "tid_min": 15,
-  "portioner": 12,
+  "portioner": 3,
   "kategorier": [
     "kott"
   ],
@@ -24,31 +24,31 @@
   "ingredienser": [
     {
       "vara": "mjukt tunnbröd",
-      "mangd": 2,
+      "mangd": 1,
       "enhet": "st"
     },
     {
       "vara": "rökt skinka i skivor",
-      "mangd": 8,
+      "mangd": 4,
       "enhet": "skivor"
     },
     {
       "vara": "färskost naturell",
-      "mangd": 100,
+      "mangd": 50,
       "enhet": "g"
     },
     {
       "vara": "gräslök",
-      "mangd": 0.5,
+      "mangd": 0.25,
       "enhet": "kruka"
     }
   ],
   "varianter": {},
   "instruktioner": [
     "Rör ihop färskost och klippt gräslök.",
-    "Bred ut på tunnbröden, ända ut i kanterna, och lägg på skinkan.",
+    "Bred ut på tunnbrödet, ända ut i kanterna, och lägg på skinkan.",
     "Rulla ihop hårt, plasta in och låt ligga i kylen en stund.",
-    "Skär varje rulle i 6 bitar strax före servering."
+    "Skär rullen i 6 bitar strax före servering."
   ],
   "tips": "Går lika bra att förbereda på förmiddagen.",
   "komplett": true

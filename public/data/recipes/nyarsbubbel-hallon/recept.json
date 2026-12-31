@@ -4,7 +4,7 @@
   "nummer": 148,
   "namn": "Alkoholfritt nyårsbubbel med hallon",
   "tid_min": 5,
-  "portioner": 6,
+  "portioner": 3,
   "kategorier": [
     "vegansk",
     "vegetarisk"
@@ -29,7 +29,7 @@
     },
     {
       "vara": "frysta hallon",
-      "mangd": 2,
+      "mangd": 1,
       "enhet": "dl"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "vara": "mynta",
-      "mangd": 1,
+      "mangd": 0.5,
       "enhet": "kruka"
     }
   ],
