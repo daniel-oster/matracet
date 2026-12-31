@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "slug": "ostmackor-vasterbotten",
+  "slug": "paprikamackor-graslok",
   "nummer": 153,
-  "namn": "Småmackor med västerbottensostkräm och paprika",
+  "namn": "Småmackor med paprika och gräslök",
   "tid_min": 10,
-  "portioner": 12,
+  "portioner": 6,
   "kategorier": [
     "vegetarisk"
   ],
@@ -24,18 +24,8 @@
   "ingredienser": [
     {
       "vara": "rostbröd",
-      "mangd": 6,
+      "mangd": 4,
       "enhet": "skivor"
-    },
-    {
-      "vara": "västerbottensost",
-      "mangd": 100,
-      "enhet": "g"
-    },
-    {
-      "vara": "färskost naturell",
-      "mangd": 100,
-      "enhet": "g"
     },
     {
       "vara": "majonnäs",
@@ -43,22 +33,26 @@
       "enhet": "msk"
     },
     {
-      "vara": "gräslök",
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
       "mangd": 0.5,
-      "enhet": "kruka"
+      "enhet": "dl"
     },
     {
       "vara": "röd paprika",
       "mangd": 0.5,
       "enhet": "st"
+    },
+    {
+      "vara": "gräslök",
+      "mangd": 0.5,
+      "enhet": "kruka"
     }
   ],
   "varianter": {},
   "instruktioner": [
-    "Riv osten fint och rör ihop med färskost, majonnäs och klippt gräslök. Peppra.",
-    "Bred krämen på alla skivorna. Lägg tunt strimlad paprika på tre av dem och lägg på de andra som lock.",
+    "Rör ihop majonnäs, crème fraîche och klippt gräslök. Salta och peppra.",
+    "Bred på alla skivorna. Lägg tunt strimlad paprika på två av dem och lägg på de andra som lock.",
     "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
   ],
-  "tips": "Annan god ost går lika bra, till exempel prästost.",
   "komplett": true
 }

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "slug": "smorgastarta-tonfisk-honokaka",
   "nummer": 143,
-  "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och avokado",
+  "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och tångkaviar",
   "tid_min": 45,
   "portioner": 6,
   "kategorier": [
@@ -64,28 +64,22 @@
       "grupp": "tonfiskröra"
     },
     {
-      "vara": "avokado",
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
       "mangd": 2,
-      "enhet": "st",
-      "grupp": "avokadoröra"
+      "enhet": "dl",
+      "grupp": "tångkaviarröra"
     },
     {
-      "vara": "färskost naturell",
-      "mangd": 100,
-      "enhet": "g",
-      "grupp": "avokadoröra"
+      "vara": "tångkaviar",
+      "mangd": 1,
+      "enhet": "burk",
+      "grupp": "tångkaviarröra"
     },
     {
-      "vara": "citron",
+      "vara": "gurka",
       "mangd": 0.5,
       "enhet": "st",
-      "grupp": "avokadoröra"
-    },
-    {
-      "vara": "gräslök",
-      "mangd": 0.5,
-      "enhet": "kruka",
-      "grupp": "avokadoröra"
+      "grupp": "tångkaviarröra"
     },
     {
       "vara": "Oatly iMat Fraiche (eller crème fraîche)",
@@ -134,13 +128,13 @@
   "instruktioner": [
     "Koka äggen i 9–10 minuter, kyl i kallt vatten och skala.",
     "Tonfiskröran: låt tonfisken rinna av ordentligt. Blanda med crème fraîche, majonnäs, finhackad rödlök, hackad dill, rivet citronskal och en skvätt citronsaft. Salta och peppra.",
-    "Avokadoröran: mosa avokadon med färskost, citronsaft och klippt gräslök. Salta och peppra.",
+    "Tångkaviarröran: gröp ur kärnorna ur gurkan, hacka den fint och låt rinna av på hushållspapper. Vänd ihop med crème fraîche och tångkaviar.",
     "Lägg en halvmåne på ett fat. Bred på all tonfiskröra och lägg på nästa halvmåne.",
-    "Bred på all avokadoröra, lägg på den sista halvmånen och tryck till lätt. Tårtan är halvrund hela vägen.",
+    "Bred på all tångkaviarröra, lägg på den sista halvmånen och tryck till lätt. Tårtan är halvrund hela vägen.",
     "Plasta in och låt stå i kylen minst 2 timmar.",
     "Rör ihop crème fraîche och majonnäs och bred över ovansidan och kanterna.",
     "Garnera strax före servering: tunna gurkskivor och tångkaviar över hela tårtan, ägghalvor eller ägg i skivor bara på ena halvan, dill och citron över."
   ],
-  "tips": "Hittar ni ingen mogen avokado, ta ostkräm i stället (färskost, riven västerbottensost och gräslök). Andra fyllningar till mittenlagret: ostkräm (färskost, riven västerbottensost och gräslök), färskost med soltorkade tomater och basilika, hummus med riven morot, räk- eller skagenröra, eller rökt lax med färskost och citron. Avokado mörknar lätt, så ha i citron och låt röran vara helt täckt av bröd.",
+  "tips": "Låt gurkan rinna av ordentligt, annars blir brödet blött.",
   "komplett": true
 }

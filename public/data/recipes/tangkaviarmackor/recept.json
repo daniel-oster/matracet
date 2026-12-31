@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "slug": "tangkaviarmackor",
+  "nummer": 154,
+  "namn": "Småmackor med tångkaviar",
+  "tid_min": 10,
+  "portioner": 6,
+  "kategorier": [
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat",
+    "småmackor"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "rostbröd",
+      "mangd": 4,
+      "enhet": "skivor"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 1,
+      "enhet": "msk"
+    },
+    {
+      "vara": "Oatly iMat Fraiche (eller crème fraîche)",
+      "mangd": 0.5,
+      "enhet": "dl"
+    },
+    {
+      "vara": "tångkaviar",
+      "mangd": 0.5,
+      "enhet": "burk"
+    },
+    {
+      "vara": "dill",
+      "mangd": 0.25,
+      "enhet": "kruka"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Rör ihop majonnäs och crème fraîche.",
+    "Bred på alla skivorna. Klicka tångkaviar och dill på två av dem och lägg på de andra som lock.",
+    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
+  ],
+  "komplett": true
+}

@@ -4,7 +4,7 @@
   "nummer": 149,
   "namn": "Småmackor med rökt lax i tre lager",
   "tid_min": 20,
-  "portioner": 12,
+  "portioner": 6,
   "kategorier": [
     "fisk"
   ],
@@ -24,17 +24,17 @@
   "ingredienser": [
     {
       "vara": "rostbröd",
-      "mangd": 6,
+      "mangd": 4,
       "enhet": "skivor"
     },
     {
       "vara": "rökt lax",
-      "mangd": 200,
+      "mangd": 125,
       "enhet": "g"
     },
     {
       "vara": "färskost naturell",
-      "mangd": 150,
+      "mangd": 100,
       "enhet": "g"
     },
     {
@@ -61,9 +61,8 @@
   "varianter": {},
   "instruktioner": [
     "Riv laxen i småbitar och blanda med hälften av färskosten, majonnäsen, rivet citronskal, lite citronsaft och hackad dill.",
-    "Bred resten av färskosten på brödet. Bygg två torn om tre skivor: bröd, laxröra, bröd, tunna gurkskivor, bröd.",
-    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka.",
-    "Det blir 2 torn × 3 fingrar. Dela fingrarna på mitten för 12 bitar."
+    "Bred resten av färskosten på brödet. Bygg ett torn: bröd, laxröra, bröd, tunna gurkskivor, bröd. Gör ett till med de sista skivorna, i två lager.",
+    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
   ],
   "tips": "Gör dem någon timme i förväg och täck med fuktat hushållspapper så torkar brödet inte.",
   "komplett": true

@@ -4,7 +4,7 @@
   "nummer": 152,
   "namn": "Äggmackor med majonnäs och krasse",
   "tid_min": 25,
-  "portioner": 12,
+  "portioner": 6,
   "kategorier": [
     "vegetarisk"
   ],
@@ -24,12 +24,12 @@
   "ingredienser": [
     {
       "vara": "rostbröd",
-      "mangd": 6,
+      "mangd": 4,
       "enhet": "skivor"
     },
     {
       "vara": "ägg",
-      "mangd": 4,
+      "mangd": 3,
       "enhet": "st"
     },
     {
@@ -52,7 +52,7 @@
   "instruktioner": [
     "Koka äggen i 9–10 minuter, kyl, skala och hacka fint.",
     "Blanda med majonnäs, senap, salt och peppar.",
-    "Bred äggröran på tre skivor, strö över krasse och lägg på lock.",
+    "Bred äggröran på två skivor, strö över krasse och lägg på lock.",
     "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
   ],
   "tips": "Klassikern heter egg and cress.",

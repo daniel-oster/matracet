@@ -1440,7 +1440,7 @@
     {
       "slug": "smorgastarta-tonfisk-honokaka",
       "nummer": 143,
-      "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och avokado",
+      "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och tångkaviar",
       "tid_min": 45,
       "kategorier": [
         "fisk"
@@ -1536,12 +1536,48 @@
       ]
     },
     {
-      "slug": "ostmackor-vasterbotten",
+      "slug": "paprikamackor-graslok",
       "nummer": 153,
-      "namn": "Småmackor med västerbottensostkräm och paprika",
+      "namn": "Småmackor med paprika och gräslök",
       "tid_min": 10,
       "kategorier": [
         "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "tangkaviarmackor",
+      "nummer": 154,
+      "namn": "Småmackor med tångkaviar",
+      "tid_min": 10,
+      "kategorier": [
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "mozzarellamackor-tomat-basilika",
+      "nummer": 155,
+      "namn": "Småmackor med mozzarella, tomat och basilika",
+      "tid_min": 10,
+      "kategorier": [
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "skinkmackor",
+      "nummer": 156,
+      "namn": "Småmackor med skinka",
+      "tid_min": 10,
+      "kategorier": [
+        "kott"
       ],
       "taggar": [
         "festmat"

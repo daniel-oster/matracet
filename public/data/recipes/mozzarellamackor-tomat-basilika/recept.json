@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "slug": "mozzarellamackor-tomat-basilika",
+  "nummer": 155,
+  "namn": "Småmackor med mozzarella, tomat och basilika",
+  "tid_min": 10,
+  "portioner": 6,
+  "kategorier": [
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat",
+    "småmackor"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "rostbröd",
+      "mangd": 4,
+      "enhet": "skivor"
+    },
+    {
+      "vara": "mozzarella",
+      "mangd": 1,
+      "enhet": "st"
+    },
+    {
+      "vara": "tomat",
+      "mangd": 2,
+      "enhet": "st"
+    },
+    {
+      "vara": "basilika",
+      "mangd": 0.5,
+      "enhet": "kruka"
+    },
+    {
+      "vara": "smör eller växtbaserat margarin",
+      "mangd": 1,
+      "enhet": "msk"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Skiva mozzarella och tomat tunt och torka av dem på hushållspapper.",
+    "Bre smör på alla skivorna. Lägg mozzarella, tomat och basilika på två av dem, salta, peppra och lägg på lock.",
+    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
+  ],
+  "tips": "Bygg dem sist så blir brödet inte blött.",
+  "komplett": true
+}
