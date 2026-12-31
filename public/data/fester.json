@@ -4,7 +4,7 @@
       "slug": "nyar",
       "namn": "Nyårsafton",
       "emoji": "🥂",
-      "beskrivning": "Halvrund smörgåstårta, småmackor, plockmat och bubbel.",
+      "beskrivning": "Halvrund smörgåstårta, småmackor och bubbel.",
       "ratter": [
         {
           "rubrik": "Huvudnumret",
@@ -13,7 +13,7 @@
           ]
         },
         {
-          "rubrik": "Småmackor",
+          "rubrik": "Småmackor och plockmat",
           "recept": [
             "smamackor-rokt-lax",
             "skinkrullar-tunnbrod",
@@ -22,12 +22,7 @@
             "paprikamackor-graslok",
             "tangkaviarmackor",
             "mozzarellamackor-tomat-basilika",
-            "skinkmackor"
-          ]
-        },
-        {
-          "rubrik": "Plockmat",
-          "recept": [
+            "skinkmackor",
             "kanapeer-tangkaviar-gurka",
             "fyllda-agghalvor"
           ]
