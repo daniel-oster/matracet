@@ -2608,7 +2608,7 @@ no new token). Läget's menu and Matracet's hub each have a link to Livet.
 ## Festmiddag: hela menyer (2026-12)
 
 `public/data/fester.json` holds party menus (`{slug, namn, emoji, beskrivning, ratter:[{rubrik, recept:[slug]}], forbered?}`),
-shown by `FestView` (start page → 🥂 Festmiddag). A dish is an ordinary recipe; a new menu is just a new
+shown by `FestView` (start page → 🥂 Festmiddag, direct link `/matracet/?vy=fest`). A dish is an ordinary recipe; a new menu is just a new
 entry in that file, no code. Party dishes are tagged `festmat` (in `NON_MEAL_TAGS`, so never proposed for
 a weekday). "Lägg hela menyn i inköpslistan" reuses `IngredientPickerModal`, which sums shared ingredients
 (`mergeRecipeIngredients`) — keep the same `vara` wording across a menu's recipes so they merge.

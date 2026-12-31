@@ -44,7 +44,7 @@ function dagFromDate(isoDate: string): string {
   return names[new Date(isoDate + 'T00:00:00Z').getUTCDay()]
 }
 
-const LINKABLE_SCREENS: ScreenName[] = ['nytt', 'familj', 'hantera']
+const LINKABLE_SCREENS: ScreenName[] = ['nytt', 'familj', 'hantera', 'fest']
 
 function initialScreen(): ScreenName {
   if (typeof window === 'undefined') return 'hub'
