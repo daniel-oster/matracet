@@ -38,11 +38,6 @@
       "enhet": "g"
     },
     {
-      "vara": "dijonsenap",
-      "mangd": 1,
-      "enhet": "tsk"
-    },
-    {
       "vara": "gräslök",
       "mangd": 0.5,
       "enhet": "kruka"
@@ -50,7 +45,7 @@
   ],
   "varianter": {},
   "instruktioner": [
-    "Rör ihop färskost, senap och klippt gräslök.",
+    "Rör ihop färskost och klippt gräslök.",
     "Bred ut på tunnbröden, ända ut i kanterna, och lägg på skinkan.",
     "Rulla ihop hårt, plasta in och låt ligga i kylen en stund.",
     "Skär varje rulle i 6 bitar strax före servering."
