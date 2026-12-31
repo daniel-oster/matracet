@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "slug": "ostmackor-vasterbotten",
+  "nummer": 153,
+  "namn": "Småmackor med västerbottensostkräm och paprika",
+  "tid_min": 10,
+  "portioner": 12,
+  "kategorier": [
+    "vegetarisk"
+  ],
+  "sasong": [
+    "vinter"
+  ],
+  "svarighet": "enkel",
+  "barnvanlig": "ja",
+  "taggar": [
+    "festmat",
+    "nyår",
+    "plockmat",
+    "småmackor"
+  ],
+  "kalla": "Egen",
+  "dagkedja": null,
+  "ingredienser": [
+    {
+      "vara": "rostbröd",
+      "mangd": 6,
+      "enhet": "skivor"
+    },
+    {
+      "vara": "västerbottensost",
+      "mangd": 100,
+      "enhet": "g"
+    },
+    {
+      "vara": "färskost naturell",
+      "mangd": 100,
+      "enhet": "g"
+    },
+    {
+      "vara": "majonnäs",
+      "mangd": 1,
+      "enhet": "msk"
+    },
+    {
+      "vara": "gräslök",
+      "mangd": 0.5,
+      "enhet": "kruka"
+    },
+    {
+      "vara": "röd paprika",
+      "mangd": 0.5,
+      "enhet": "st"
+    }
+  ],
+  "varianter": {},
+  "instruktioner": [
+    "Riv osten fint och rör ihop med färskost, majonnäs och klippt gräslök. Peppra.",
+    "Bred krämen på alla skivorna. Lägg tunt strimlad paprika på tre av dem och lägg på de andra som lock.",
+    "Skär bort kanterna med en vass brödkniv och skär i avlånga fingrar, 3 per macka."
+  ],
+  "tips": "Annan god ost går lika bra, till exempel prästost.",
+  "komplett": true
+}
