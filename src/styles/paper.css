@@ -1372,3 +1372,20 @@ button.plan-cell { cursor: pointer; }
 .wprop-btn:disabled { opacity: .45; cursor: default; }
 .wprop-btn--keep { background: var(--ink); color: var(--cream); border-color: var(--ink); }
 .wprop-btn--x { color: var(--sub); padding: 5px 9px; }
+
+/* ── Utskrift av en hel festmeny (FestPrint.tsx, portal on <body>) ─────────── */
+.fest-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.fest-print { display: none; }
+
+@media print {
+  body:has(> .fest-print) > #root { display: none !important; }
+  .fest-print { display: block; font-size: 10pt; line-height: 1.4; }
+  .fest-print h1 { font-size: 18pt; font-weight: normal; margin: 0 0 2mm; }
+  .fest-print ol { margin: 0; padding-left: 5mm; }
+  .fest-print-recipe { break-inside: avoid; border-top: 0.6pt solid #000; padding-top: 2mm; margin-top: 4mm; }
+  .fest-print-recipe h2 { font-size: 13pt; font-weight: normal; margin: 0 0 1.5mm; }
+  .fest-print-cols { display: grid; grid-template-columns: 32% 1fr; column-gap: 8mm; align-items: start; }
+  .fest-print-ings { list-style: none; margin: 0; padding: 0; }
+  .fest-print-group { font-weight: bold; margin-top: 1mm; }
+  .fest-print-tips { font-style: italic; margin: 1.5mm 0 0; }
+}

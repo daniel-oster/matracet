@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import type { Recipe, RecipeIndexEntry } from '../../types'
 import { fetchData } from '../../lib/dataFetch'
 import IngredientPickerModal from '../IngredientPickerModal'
 import TopBar from '../TopBar'
+import FestPrint from '../FestPrint'
 
 /** A party menu (public/data/fester.json): a whole set of recipes served together. */
 interface Fest {
@@ -23,6 +25,7 @@ interface Props {
 export default function FestView({ onBack, recipeIndex, onOpenRecipe }: Props) {
   const [fester, setFester] = useState<Fest[] | null>(null)
   const [failed, setFailed] = useState(false)
+  const [loaded, setLoaded] = useState<Record<string, Recipe[]>>({})
   const [shopping, setShopping] = useState<{ title: string; recipes: Recipe[] } | null>(null)
 
   useEffect(() => {
@@ -32,17 +35,32 @@ export default function FestView({ onBack, recipeIndex, onOpenRecipe }: Props) {
       .catch(() => setFailed(true))
   }, [])
 
-  async function shopFor(fest: Fest) {
-    try {
-      const recipes = await Promise.all(fest.ratter.flatMap(r => r.recept).map(async slug => {
-        const res = await fetchData(`/matracet/data/recipes/${slug}/recept.json`)
-        if (!res.ok) throw new Error(slug)
-        return res.json() as Promise<Recipe>
-      }))
-      setShopping({ title: fest.namn, recipes })
-    } catch {
-      setFailed(true)
-    }
+  // Loaded up front so that printing happens directly on the tap (iOS ignores a late print call).
+  useEffect(() => {
+    fester?.forEach(async fest => {
+      try {
+        const recipes = await Promise.all(fest.ratter.flatMap(r => r.recept).map(async slug => {
+          const res = await fetchData(`/matracet/data/recipes/${slug}/recept.json`)
+          if (!res.ok) throw new Error(slug)
+          return res.json() as Promise<Recipe>
+        }))
+        setLoaded(prev => ({ ...prev, [fest.slug]: recipes }))
+      } catch {
+        setFailed(true)
+      }
+    })
+  }, [fester])
+
+  const [printing, setPrinting] = useState<string | null>(null)
+
+  useEffect(() => {
+    if (printing) window.print()
+    // Kept mounted afterwards: some browsers build the preview after print() returns.
+  }, [printing])
+
+  function print(slug: string) {
+    if (printing === slug) window.print()
+    else setPrinting(slug)
   }
 
   return (
@@ -55,9 +73,24 @@ export default function FestView({ onBack, recipeIndex, onOpenRecipe }: Props) {
             <section key={fest.slug}>
               <h2 className="fest-title">{fest.emoji} {fest.namn}</h2>
               <p className="fest-sub">{fest.beskrivning}</p>
-              <button type="button" className="overlay-add-shop-btn" onClick={() => shopFor(fest)}>
-                🛒 Lägg hela menyn i inköpslistan
-              </button>
+              <div className="fest-actions">
+                <button
+                  type="button"
+                  className="overlay-add-shop-btn"
+                  disabled={!loaded[fest.slug]}
+                  onClick={() => setShopping({ title: fest.namn, recipes: loaded[fest.slug] })}
+                >
+                  🛒 Lägg hela menyn i inköpslistan
+                </button>
+                <button
+                  type="button"
+                  className="overlay-add-shop-btn"
+                  disabled={!loaded[fest.slug]}
+                  onClick={() => print(fest.slug)}
+                >
+                  🖨 Skriv ut alla recept
+                </button>
+              </div>
               {fest.ratter.map(group => (
                 <div key={group.rubrik}>
                   <h3 className="fest-rubrik">{group.rubrik}</h3>
@@ -87,6 +120,10 @@ export default function FestView({ onBack, recipeIndex, onOpenRecipe }: Props) {
           ))}
         </div>
       </div>
+      {fester?.filter(f => f.slug === printing).map(f => createPortal(
+        <FestPrint title={f.namn} recipes={loaded[f.slug]} forbered={f.forbered} />,
+        document.body,
+      ))}
       {shopping && (
         <IngredientPickerModal recipes={shopping.recipes} title={shopping.title} onClose={() => setShopping(null)} />
       )}
