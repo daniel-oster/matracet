@@ -4,17 +4,44 @@
       "slug": "nyar",
       "namn": "Nyårsafton",
       "emoji": "🥂",
-      "beskrivning": "Smörgåstårta, plockmat, fyllda ägg och bubbel.",
+      "beskrivning": "Halvrund smörgåstårta, småmackor, plockmat och bubbel.",
       "ratter": [
-        { "rubrik": "Huvudnumret", "recept": ["smorgastarta-tonfisk-honokaka"] },
-        { "rubrik": "Plockmat", "recept": ["kanapeer-rokt-lax", "kanapeer-skinka-farskost", "kanapeer-tangkaviar-gurka", "fyllda-agghalvor"] },
-        { "rubrik": "Att dricka", "recept": ["nyarsbubbel-hallon"] }
+        {
+          "rubrik": "Huvudnumret",
+          "recept": [
+            "smorgastarta-tonfisk-honokaka"
+          ]
+        },
+        {
+          "rubrik": "Småmackor",
+          "recept": [
+            "smamackor-rokt-lax",
+            "skinkrullar-tunnbrod",
+            "gurkmackor-high-tea",
+            "aggmackor-krasse",
+            "cheddarmackor-chutney"
+          ]
+        },
+        {
+          "rubrik": "Plockmat",
+          "recept": [
+            "kanapeer-tangkaviar-gurka",
+            "fyllda-agghalvor"
+          ]
+        },
+        {
+          "rubrik": "Att dricka",
+          "recept": [
+            "nyarsbubbel-hallon"
+          ]
+        }
       ],
       "forbered": [
-        "Koka alla ägg på en gång (13 stycken: 7 till tårtan och 6 till ägghalvorna).",
+        "Koka alla ägg på en gång (13 stycken: 3 till tårtan, 4 till äggmackorna och 6 till ägghalvorna).",
         "Bygg smörgåstårtan minst 2 timmar före servering och lägg bubblet kallt samtidigt.",
-        "Rör ihop laxröran, skinkfärskosten och citronfraichen i förväg.",
-        "Strax före: garnera tårtan och lägg ihop plockmaten."
+        "Rulla tunnbrödsrullarna och rör ihop rörorna i förväg.",
+        "Bygg småmackorna sist och täck med fuktat hushållspapper.",
+        "Strax före: garnera tårtan och skär rullarna."
       ]
     }
   ]

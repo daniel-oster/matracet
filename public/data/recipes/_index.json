@@ -1440,34 +1440,10 @@
     {
       "slug": "smorgastarta-tonfisk-honokaka",
       "nummer": 143,
-      "namn": "Smörgåstårta på hönökaka med tonfisk, ägg och tångkaviar",
-      "tid_min": 60,
+      "namn": "Halvrund smörgåstårta på hönökaka med tonfisk och avokado",
+      "tid_min": 45,
       "kategorier": [
         "fisk"
-      ],
-      "taggar": [
-        "festmat"
-      ]
-    },
-    {
-      "slug": "kanapeer-rokt-lax",
-      "nummer": 144,
-      "namn": "Kanapéer med rökt lax och pepparrot",
-      "tid_min": 20,
-      "kategorier": [
-        "fisk"
-      ],
-      "taggar": [
-        "festmat"
-      ]
-    },
-    {
-      "slug": "kanapeer-skinka-farskost",
-      "nummer": 145,
-      "namn": "Skinkrullar med färskost på gurka",
-      "tid_min": 15,
-      "kategorier": [
-        "kott"
       ],
       "taggar": [
         "festmat"
@@ -1505,6 +1481,66 @@
       "tid_min": 5,
       "kategorier": [
         "vegansk",
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "smamackor-rokt-lax",
+      "nummer": 149,
+      "namn": "Småmackor med rökt lax i tre lager",
+      "tid_min": 20,
+      "kategorier": [
+        "fisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "skinkrullar-tunnbrod",
+      "nummer": 150,
+      "namn": "Skinkrullar på tunnbröd",
+      "tid_min": 15,
+      "kategorier": [
+        "kott"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "gurkmackor-high-tea",
+      "nummer": 151,
+      "namn": "Gurkmackor som till engelskt te",
+      "tid_min": 15,
+      "kategorier": [
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "aggmackor-krasse",
+      "nummer": 152,
+      "namn": "Äggmackor med majonnäs och krasse",
+      "tid_min": 25,
+      "kategorier": [
+        "vegetarisk"
+      ],
+      "taggar": [
+        "festmat"
+      ]
+    },
+    {
+      "slug": "cheddarmackor-chutney",
+      "nummer": 153,
+      "namn": "Småmackor med cheddar och chutney",
+      "tid_min": 10,
+      "kategorier": [
         "vegetarisk"
       ],
       "taggar": [

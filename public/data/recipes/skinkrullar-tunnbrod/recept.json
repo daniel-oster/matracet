@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "slug": "kanapeer-skinka-farskost",
-  "nummer": 145,
-  "namn": "Skinkrullar med färskost på gurka",
+  "slug": "skinkrullar-tunnbrod",
+  "nummer": 150,
+  "namn": "Skinkrullar på tunnbröd",
   "tid_min": 15,
   "portioner": 12,
   "kategorier": [
@@ -16,19 +16,20 @@
   "taggar": [
     "festmat",
     "nyår",
-    "plockmat"
+    "plockmat",
+    "småmackor"
   ],
   "kalla": "Egen",
   "dagkedja": null,
   "ingredienser": [
     {
-      "vara": "gurka",
-      "mangd": 1,
+      "vara": "mjukt tunnbröd",
+      "mangd": 2,
       "enhet": "st"
     },
     {
       "vara": "rökt skinka i skivor",
-      "mangd": 6,
+      "mangd": 8,
       "enhet": "skivor"
     },
     {
@@ -45,19 +46,15 @@
       "vara": "gräslök",
       "mangd": 0.5,
       "enhet": "kruka"
-    },
-    {
-      "vara": "körsbärstomater",
-      "mangd": 6,
-      "enhet": "st"
     }
   ],
   "varianter": {},
   "instruktioner": [
     "Rör ihop färskost, senap och klippt gräslök.",
-    "Bred ett tunt lager på skinkskivorna, rulla ihop och dela varje rulle på mitten.",
-    "Skär gurkan i 12 tjocka skivor. Sätt en skinkrulle och en halv tomat på varje med en tandpetare."
+    "Bred ut på tunnbröden, ända ut i kanterna, och lägg på skinkan.",
+    "Rulla ihop hårt, plasta in och låt ligga i kylen en stund.",
+    "Skär varje rulle i 6 bitar strax före servering."
   ],
-  "tips": "Ett bra alternativ för den som inte vill ha lax.",
+  "tips": "Går lika bra att förbereda på förmiddagen.",
   "komplett": true
 }
