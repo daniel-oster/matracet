@@ -90,6 +90,19 @@ function isoDate(s) {
   return m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null;
 }
 
+const yearBack = (iso) => `${Number(iso.slice(0, 4)) - 1}${iso.slice(4)}`;
+
+/** Around New Year Axfood states the wrong year on one end: "28/12-2027 .. 03/01-2027" and
+ * "21/12-2026 .. 27/12-2027" were both seen in 2026-W52/W53. A flyer offer never runs backwards
+ * or for a whole year, so the end that makes it do so is moved back one year. */
+function saneDates(from, to) {
+  if (from && to) {
+    if (from > to && yearBack(from) <= to) return { from: yearBack(from), to };
+    if (yearBack(to) >= from) return { from, to: yearBack(to) };
+  }
+  return { from, to };
+}
+
 function unitOf(s) {
   const m = String(s ?? '').match(/\/\s*(kg|l|st)\b/i);
   return m ? m[1].toLowerCase() : null;
@@ -177,8 +190,7 @@ function parseOffer(r) {
       varutyp: cls.varutyp,
       kategori_kalla: cls.kategori_kalla,
     },
-    from: isoDate(p.startDate),
-    to: isoDate(p.endDate),
+    ...saneDates(isoDate(p.startDate), isoDate(p.endDate)),
   };
 }
 

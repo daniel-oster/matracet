@@ -6,7 +6,7 @@
   "vecka": "2026-W53",
   "giltigt_fran": "2026-12-28",
   "giltigt_till": "2027-01-03",
-  "hamtad": "2027-01-01",
+  "hamtad": "2027-01-02",
   "kalla_url": "https://www.hemkop.se/erbjudanden/4638",
   "urval": "automatiskt hämtad (erbjudanden-weekly.mjs): livsmedel och hushåll; 0 av 62 erbjudanden utsorterade (blöjor, djurmat, ljus, kläder, m.m.)",
   "antal": 62,
@@ -30,8 +30,7 @@
       "kategori": "frallor_tunnbrod",
       "form": null,
       "varutyp": "frallor_tunnbrod",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Läsk",
@@ -52,8 +51,7 @@
       "kategori": "lask_vatten",
       "form": null,
       "varutyp": "lask_vatten",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Svensk fläskytterfilé",
@@ -77,8 +75,7 @@
       "kategori": "kott",
       "form": "farsk",
       "varutyp": "kott",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Vispgrädde",
@@ -101,8 +98,7 @@
       "kategori": "mjolk_gradde",
       "form": "kyld",
       "varutyp": "mjolk_gradde",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Svenskt smör",
@@ -125,8 +121,7 @@
       "kategori": "smor_margarin",
       "form": "kyld",
       "varutyp": "smor_margarin",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Pizza",
@@ -147,8 +142,7 @@
       "kategori": "pizza",
       "form": "fryst",
       "varutyp": "pizza",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Glass",
@@ -171,8 +165,7 @@
       "kategori": "glass",
       "form": "fryst",
       "varutyp": "glass",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Tvättmedel, Sköljmedel",
@@ -195,8 +188,7 @@
       "kategori": "stad_disk_tvatt",
       "form": null,
       "varutyp": "stad_disk_tvatt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Ekologisk citrusjuice",
@@ -219,8 +211,7 @@
       "kategori": "juice_saft",
       "form": null,
       "varutyp": "juice_saft",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Räkor med skal",
@@ -244,8 +235,7 @@
       "kategori": "skaldjur",
       "form": "fryst",
       "varutyp": "skaldjur",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Cashewnötter",
@@ -266,8 +256,7 @@
       "kategori": "notter_torkat",
       "form": null,
       "varutyp": "notter_torkat",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Potatisgratäng",
@@ -288,8 +277,7 @@
       "kategori": "gratang_paj",
       "form": null,
       "varutyp": "gratang_paj",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Handdiskmedel",
@@ -312,8 +300,7 @@
       "kategori": "stad_disk_tvatt",
       "form": null,
       "varutyp": "stad_disk_tvatt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Vannameiräkor",
@@ -336,8 +323,7 @@
       "kategori": "skaldjur",
       "form": "fryst",
       "varutyp": "skaldjur",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Prosciutto Crudo",
@@ -358,8 +344,7 @@
       "kategori": "charkuterier",
       "form": "kyld",
       "varutyp": "charkuterier",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Läsk 4-pack",
@@ -380,8 +365,7 @@
       "kategori": "lask_vatten",
       "form": null,
       "varutyp": "lask_vatten",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Roast´n Toast",
@@ -402,8 +386,7 @@
       "kategori": "matbrod",
       "form": null,
       "varutyp": "matbrod",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Falafel",
@@ -427,8 +410,7 @@
       "kategori": "enportionsratt",
       "form": "fryst",
       "varutyp": "enportionsratt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Handskalade räkor",
@@ -451,8 +433,7 @@
       "kategori": "skaldjur",
       "form": "kyld",
       "varutyp": "skaldjur",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Nöt & Grönt färs",
@@ -477,8 +458,7 @@
       "kategori": "fars_kottbullar",
       "form": "farsk",
       "varutyp": "fars_kottbullar",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Maskindiskmedel",
@@ -501,8 +481,7 @@
       "kategori": "stad_disk_tvatt",
       "form": null,
       "varutyp": "stad_disk_tvatt",
-      "kategori_kalla": "regel",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "regel"
     },
     {
       "namn": "Chokladkakor Excellence",
@@ -523,8 +502,7 @@
       "kategori": "choklad",
       "form": null,
       "varutyp": "choklad",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Pasta",
@@ -545,8 +523,7 @@
       "kategori": "pasta",
       "form": "torr",
       "varutyp": "pasta",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Delikatesspotatis",
@@ -570,8 +547,7 @@
       "kategori": "potatis_rotfrukt",
       "form": "farsk",
       "varutyp": "potatis_rotfrukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Avokado",
@@ -594,8 +570,7 @@
       "kategori": "frukt",
       "form": "fryst",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Mango",
@@ -618,8 +593,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Soppa",
@@ -640,8 +614,7 @@
       "kategori": "kyld_soppa",
       "form": "kyld",
       "varutyp": "kyld_soppa",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Kaffe",
@@ -708,8 +681,7 @@
       "kategori": "kryddor_buljong",
       "form": "torr",
       "varutyp": "kryddor_buljong",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Babyspenat, Ruccola, Småbladsmix",
@@ -733,8 +705,7 @@
       "kategori": "gronsaker",
       "form": "farsk",
       "varutyp": "gronsaker",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Tacosås",
@@ -755,8 +726,7 @@
       "kategori": "sas_dressing",
       "form": "torr",
       "varutyp": "sas_dressing",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Ekologiska bär",
@@ -782,8 +752,7 @@
       "kategori": "bar",
       "form": "fryst",
       "varutyp": "bar",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Vitlöksbaguette 2-pack",
@@ -804,8 +773,7 @@
       "kategori": "frallor_tunnbrod",
       "form": "fryst",
       "varutyp": "frallor_tunnbrod",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Juice",
@@ -826,8 +794,7 @@
       "kategori": "juice_saft",
       "form": null,
       "varutyp": "juice_saft",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Ekologisk gräddfil",
@@ -852,8 +819,7 @@
       "kategori": "fil_yoghurt",
       "form": "kyld",
       "varutyp": "fil_yoghurt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Isbitar",
@@ -874,8 +840,7 @@
       "kategori": "ovrigt",
       "form": "fryst",
       "varutyp": "ovrigt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Gordal oliver",
@@ -896,8 +861,7 @@
       "kategori": "inlagt_delikatess",
       "form": "torr",
       "varutyp": "inlagt_delikatess",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Cider",
@@ -918,8 +882,7 @@
       "kategori": "ol_cider",
       "form": null,
       "varutyp": "ol_cider",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Snacks",
@@ -940,8 +903,7 @@
       "kategori": "chips_snacks",
       "form": null,
       "varutyp": "chips_snacks",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Rostbröd",
@@ -962,8 +924,7 @@
       "kategori": "matbrod",
       "form": null,
       "varutyp": "matbrod",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Chips",
@@ -984,8 +945,7 @@
       "kategori": "chips_snacks",
       "form": null,
       "varutyp": "chips_snacks",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Ekologisk rapsolja",
@@ -1009,8 +969,7 @@
       "kategori": "olja_vinager",
       "form": "torr",
       "varutyp": "olja_vinager",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Riven Gouda",
@@ -1031,8 +990,7 @@
       "kategori": "ost_hard",
       "form": "kyld",
       "varutyp": "ost_hard",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Chips",
@@ -1053,8 +1011,7 @@
       "kategori": "chips_snacks",
       "form": "torr",
       "varutyp": "chips_snacks",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Såser",
@@ -1075,8 +1032,7 @@
       "kategori": "sas_dressing",
       "form": "torr",
       "varutyp": "sas_dressing",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Pajdeg, Smördeg",
@@ -1097,8 +1053,7 @@
       "kategori": "bak_sott",
       "form": "kyld",
       "varutyp": "bak_sott",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Pizzasås",
@@ -1121,8 +1076,7 @@
       "kategori": "sas_dressing",
       "form": "torr",
       "varutyp": "sas_dressing",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Varmkorv",
@@ -1146,8 +1100,7 @@
       "kategori": "korv",
       "form": "kyld",
       "varutyp": "korv",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Fond",
@@ -1168,8 +1121,7 @@
       "kategori": "kryddor_buljong",
       "form": "torr",
       "varutyp": "kryddor_buljong",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Energidryck",
@@ -1190,8 +1142,7 @@
       "kategori": "energidryck",
       "form": null,
       "varutyp": "energidryck",
-      "kategori_kalla": "regel",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "regel"
     },
     {
       "namn": "Toalettpapper Classic",
@@ -1214,8 +1165,7 @@
       "kategori": "papper_pasar_folie",
       "form": null,
       "varutyp": "papper_pasar_folie",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Ekologisk basilika",
@@ -1241,8 +1191,7 @@
       "kategori": "farska_kryddor",
       "form": "farsk",
       "varutyp": "farska_kryddor",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Säsongsbukett",
@@ -1263,8 +1212,7 @@
       "kategori": "blommor_vaxter",
       "form": null,
       "varutyp": "blommor_vaxter",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Gröna, röda druvor",
@@ -1287,8 +1235,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Avokado",
@@ -1311,8 +1258,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Cocktailtomater",
@@ -1335,8 +1281,7 @@
       "kategori": "gronsaker",
       "form": "farsk",
       "varutyp": "gronsaker",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Passionsfrukt",
@@ -1359,8 +1304,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Lime",
@@ -1383,8 +1327,7 @@
       "kategori": "frukt",
       "form": "farsk",
       "varutyp": "frukt",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Sirloin steak, Top blade",
@@ -1405,8 +1348,7 @@
       "kategori": "kott",
       "form": "farsk",
       "varutyp": "kott",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Svensk entrecôte",
@@ -1430,8 +1372,7 @@
       "kategori": "kott",
       "form": "farsk",
       "varutyp": "kott",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     },
     {
       "namn": "Svensk kalkonbröstfilé",
@@ -1456,8 +1397,7 @@
       "kategori": "fagel",
       "form": "farsk",
       "varutyp": "fagel",
-      "kategori_kalla": "model",
-      "giltigt_fran": "2027-12-28"
+      "kategori_kalla": "model"
     }
   ]
 }
